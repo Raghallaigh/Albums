@@ -324,5 +324,161 @@
             "Heavy metal"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Band-Maid",
+        "album_title": "New Beginning",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/ec/New_Beginning_%28Band-Maid_album%29.png",
+        "release_date": "2015-11-18",
+        "genres": [
+            "Hard rock",
+            "Heavy metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Band-Maid",
+        "album_title": "Brand New Maid",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/87/BandMaid_BrandNew.jpeg",
+        "release_date": "2016-05-18",
+        "genres": [
+            "Hard rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Band-Maid",
+        "album_title": "Just Bring It",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/8c/This_is_the_cover_art_for_Just_Bring_It_%28album%29._The_cover_art_copyright_is_believed_to_belong_to_the_record_label_or_the_graphic_artist%28s%29.png",
+        "release_date": "2017-01-11",
+        "genres": [],
+        "owned": true
+    },
+    {
+        "album_artist": "Band-Maid",
+        "album_title": "World Domination",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/8e/World_Domination_%28Band-Maid_album%29.png",
+        "release_date": "2018-02-14",
+        "genres": [],
+        "owned": true
+    },
+    {
+        "album_artist": "Band-Maid",
+        "album_title": "Conqueror",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/8f/Band-Maid_Conqueror.jpg",
+        "release_date": "2019-12-04",
+        "genres": [
+            "Hard rock",
+            "Heavy metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Band-Maid",
+        "album_title": "Unseen World",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/15/Unseen_World.jpg",
+        "release_date": "2021-01-13",
+        "genres": [
+            "Hard rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Architects",
+        "album_title": "Hollow Crown",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/18/Albumcoverhollowcrown.jpg",
+        "release_date": "2009-01-26",
+        "genres": [
+            "Metalcore",
+            "Mathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Architects",
+        "album_title": "The Here and Now",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/20/Thehereandnow.jpg",
+        "release_date": "2011-01-19",
+        "genres": [
+            "Melodic hardcore",
+            "Metalcore",
+            "Math metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Architects",
+        "album_title": "Daybreaker",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/42/Daybreaker%2C_album_by_British_band_Architects.jpg",
+        "release_date": "2012-05-28",
+        "genres": [
+            "Metalcore",
+            "Progressive metal",
+            "Mathcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Architects",
+        "album_title": "Lost Forever // Lost Together",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/81/Architects_-_Lost_Forever_Lost_Together.jpg",
+        "release_date": "2014-03-11",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Architects",
+        "album_title": "All Our Gods Have Abandoned Us",
+        "album_art": "https://upload.wikimedia.org/wikipedia/commons/1/10/Architects_-_All_Our_Gods_Have_Abandoned_Us_cover.jpg",
+        "release_date": "2016-05-27",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Architects",
+        "album_title": "Holy Hell",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/9c/Architectsalbum8cover.jpg",
+        "release_date": "2018-11-09",
+        "genres": [
+            "Metalcore",
+            "Progressive metalcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Architects",
+        "album_title": "For Those That Wish to Exist",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/cc/ArchitectsFTTWTE.jpg",
+        "release_date": "2021-02-26",
+        "genres": [
+            "Alternative metal",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Aiden",
+        "album_title": "Our Gangs Dark Oath",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/72/Aiden_ogda_eu.jpg",
+        "release_date": "2004-06-01",
+        "genres": [
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Aiden",
+        "album_title": "Nightmare Anatomy",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/4f/Nightmare_Anatomy_Cover.jpg",
+        "release_date": "2005-10-04",
+        "genres": [
+            "Post-hardcore"
+        ],
+        "owned": true
     }
 ]
