@@ -763,5 +763,103 @@
         "release_date": "2009",
         "genres": [],
         "owned": false
+    },
+    {
+        "album_artist": "Can't Swim",
+        "album_title": "This Too Won't Pass",
+        "album_art": "https://dn711302.ca.archive.org/0/items/mbid-b01526ee-1fcb-4b66-941a-7b8c72a10797/mbid-b01526ee-1fcb-4b66-941a-7b8c72a10797-21512182464_thumb250.jpg",
+        "release_date": "2018",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Cane Hill",
+        "album_title": "Smile",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/65/Smile_cover_by_Cane_Hill.jpg",
+        "release_date": "2016-07-15",
+        "genres": [
+            "Nu metal",
+            "Nu metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Cane Hill",
+        "album_title": "Too Far Gone",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/15/CaneHill_TooFarGone.jpg",
+        "release_date": "2018-01-19",
+        "genres": [
+            "Nu metal",
+            "Grunge",
+            "Groove metal",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Chevelle",
+        "album_title": "Sci-Fi Crimes",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/73/ChevelleSCIFICRIMES.jpg",
+        "release_date": "2009-08-31",
+        "genres": [
+            "Alternative metal",
+            "Hard rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Chiodos",
+        "album_title": "All's Well That Ends Well",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/bb/All%27s_Well_That_Ends_Well_front_cover.jpg",
+        "release_date": "2005-07-26",
+        "genres": [
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Chiodos",
+        "album_title": "Bone Palace Ballet",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1d/Bpb_grand_coda.jpg",
+        "release_date": "2007-09-04",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Alternative rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Citizen",
+        "album_title": "Youth",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/2e/Citizen_Youth_Album_Cover.jpg",
+        "release_date": "2013-06-11",
+        "genres": [
+            "Emo",
+            "Grunge"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Citizen",
+        "album_title": "As You Please",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/db/Citizen_As_You_Please.jpg",
+        "release_date": "2017-10-06",
+        "genres": [
+            "Alternative rock",
+            "Emo",
+            "Shoegaze"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Clipping",
+        "album_title": "Splendor & Misery",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/cf/Clipping._-_Splendor_%26_Misery.jpg",
+        "release_date": "2016-09-09",
+        "genres": [
+            "Experimental hip hop"
+        ],
+        "owned": false
     }
 ]
