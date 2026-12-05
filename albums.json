@@ -1,0 +1,328 @@
+[
+    {
+        "album_artist": "36 Crazyfists",
+        "album_title": "Bitterness the Star",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/4e/BitternessTheStar.jpg",
+        "release_date": "2002-04-04",
+        "genres": [
+            "Nu metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "36 Crazyfists",
+        "album_title": "A Snow Capped Romance",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/13/A_Snow_Capped_Romance.jpg",
+        "release_date": "2004-03-16",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "A Static Lullaby",
+        "album_title": "A Static Lullaby",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/fd/Aslcover.jpg",
+        "release_date": "2006-10-10",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "A Day to Remember",
+        "album_title": "And Their Name Was Treason",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b8/And_Their_Name_Was_Treason_%28IND1024%29.jpg",
+        "release_date": "2005-05-10",
+        "genres": [
+            "Metalcore",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "A Day to Remember",
+        "album_title": "For Those Who Have Heart",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/9c/VR337_ADayToRemember.jpg",
+        "release_date": "2007-01-22",
+        "genres": [
+            "Metalcore",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "A Day to Remember",
+        "album_title": "Homesick",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/79/AdaytorememberHOMESICK.jpg",
+        "release_date": "2009-02-03",
+        "genres": [
+            "Metalcore",
+            "Pop-punk",
+            "Post-hardcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "A Day to Remember",
+        "album_title": "What Separates Me from You",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a1/ADTR_WSMFY.jpg",
+        "release_date": "2010-11-15",
+        "genres": [
+            "Pop-punk",
+            "Post-hardcore",
+            "Metalcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Acceptance",
+        "album_title": "Phantoms",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1f/Acceptance_Phantoms_Cover.jpg",
+        "release_date": "2005-04-26",
+        "genres": [
+            "Pop-punk",
+            "Emo",
+            "Alternative rock",
+            "Pop rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Adept",
+        "album_title": "Another Year of Disaster",
+        "album_art": "",
+        "release_date": "2009-02-04",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "AFI",
+        "album_title": "Decemberunderground",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/04/AFI_-_Decemberunderground_cover.jpg",
+        "release_date": "2006-06-06",
+        "genres": [
+            "Post-hardcore",
+            "Alternative rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Alexisonfire",
+        "album_title": "Watch Out!",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/3e/Alexisonfire_watchout.png",
+        "release_date": "2004-06-08",
+        "genres": [
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Alexisonfire",
+        "album_title": "Crisis",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a0/Orig_Crisis_300RGB.jpg",
+        "release_date": "2006-08-22",
+        "genres": [
+            "Post-hardcore",
+            "Melodic hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Alexisonfire",
+        "album_title": "Old Crows / Young Cardinals",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/32/Alexisonfire_-_Old_Crows_-_Young_Cardinals_%282009%29.jpg",
+        "release_date": "2009-06-23",
+        "genres": [
+            "Post-hardcore",
+            "Melodic hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "All Shall Perish",
+        "album_title": "Hate, Malice, Revenge",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/3e/Hatemalicerevengecvr.jpg",
+        "release_date": "2003-08-19",
+        "genres": [
+            "Deathcore",
+            "Technical death metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "All Shall Perish",
+        "album_title": "The Price of Existence",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/5a/Allshallperish_price.jpg",
+        "release_date": "2006-08-08",
+        "genres": [
+            "Deathcore",
+            "Melodic death metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "All Time Low",
+        "album_title": "So Wrong, It's Right",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/03/So_wrong_its_right.jpg",
+        "release_date": "2007-09-25",
+        "genres": [
+            "Pop-punk",
+            "Emo",
+            "Emo pop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "All Time Low",
+        "album_title": "Nothing Personal",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7e/Alltimelownothingpersonal.jpg",
+        "release_date": "2009-07-07",
+        "genres": [
+            "Emo pop",
+            "Pop-punk",
+            "Pop rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "AngelMaker",
+        "album_title": "Dissentient",
+        "album_art": "",
+        "release_date": "2005",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Anti-Flag",
+        "album_title": "For Blood and Empire",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6b/For_Blood_and_Empire_cover.JPG",
+        "release_date": "2006-03-21",
+        "genres": [
+            "Punk rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Armor for Sleep",
+        "album_title": "What to Do When You Are Dead",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a6/Evr104.jpeg",
+        "release_date": "2005-02-22",
+        "genres": [
+            "Punk rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Artifex Pereo",
+        "album_title": "Time in Place",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/d7/ArtifexPereoTimeinPlace.jpg",
+        "release_date": "2014-05-27",
+        "genres": [
+            "Alternative rock",
+            "Experimental rock",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Atreyu",
+        "album_title": "The Curse",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/fe/The_Curse_Atreyu.jpg",
+        "release_date": "2004-06-29",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Atreyu",
+        "album_title": "A Death-Grip on Yesterday",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1e/Atreyu_-_ADGOY.jpg",
+        "release_date": "2006-03-28",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Atreyu",
+        "album_title": "Lead Sails Paper Anchor",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/e5/Atreyu_lead_sails_paper_anchor.jpg",
+        "release_date": "2007-08-28",
+        "genres": [
+            "Alternative metal",
+            "Melodic metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Atreyu",
+        "album_title": "In Our Wake",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/29/AtreyuInOurWake.jpg",
+        "release_date": "2018-10-12",
+        "genres": [
+            "Alternative metal",
+            "Melodic metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "August Burns Red",
+        "album_title": "Messengers",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f7/Messengers.jpg",
+        "release_date": "2007-06-19",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "August Burns Red",
+        "album_title": "Constellations",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6d/AugustburnsredCONSTELLATIONS.jpg",
+        "release_date": "2009-07-14",
+        "genres": [
+            "Melodic metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Avatar",
+        "album_title": "Hail the Apocalypse",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f3/Hail_the_Apocalypse_%28Avatar_album_-_cover_art%29.jpg",
+        "release_date": "2014-05-13",
+        "genres": [
+            "Alternative metal",
+            "Groove metal",
+            "Melodic death metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Avatar",
+        "album_title": "Feathers & Flesh",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a4/Avatar_Feather_%26_Flesh_cover.jpg",
+        "release_date": "2016-05-13",
+        "genres": [
+            "Alternative metal",
+            "Groove metal",
+            "Melodic death metal",
+            "Hard rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Avatar",
+        "album_title": "Avatar Country",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/35/Avatar_Country_Album_Cover.jpg",
+        "release_date": "2018-01-12",
+        "genres": [
+            "Alternative metal",
+            "Groove metal",
+            "Heavy metal"
+        ],
+        "owned": false
+    }
+]
