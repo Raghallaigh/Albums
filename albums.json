@@ -91,7 +91,7 @@
     {
         "album_artist": "Adept",
         "album_title": "Another Year of Disaster",
-        "album_art": "",
+        "album_art": "https://dn721707.ca.archive.org/0/items/mbid-a4dff271-242b-4fd6-9be4-98ebddd1f843/mbid-a4dff271-242b-4fd6-9be4-98ebddd1f843-41970873588_thumb250.jpg",
         "release_date": "2009-02-04",
         "genres": [],
         "owned": false
@@ -189,7 +189,7 @@
     {
         "album_artist": "AngelMaker",
         "album_title": "Dissentient",
-        "album_art": "",
+        "album_art": "https://dn710708.ca.archive.org/0/items/mbid-7cfb04aa-792c-42d4-bed6-49dc66e3de14/mbid-7cfb04aa-792c-42d4-bed6-49dc66e3de14-11420621380_thumb250.jpg",
         "release_date": "2005",
         "genres": [],
         "owned": false
@@ -480,5 +480,92 @@
             "Post-hardcore"
         ],
         "owned": true
+    },
+    {
+        "album_artist": "Bring Me the Horizon",
+        "album_title": "Count Your Blessings",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/fa/BMTH_Count_Your_Blessings.png",
+        "release_date": "2006-10-30",
+        "genres": [
+            "Deathcore",
+            "Melodic death metal",
+            "Metalcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Bring Me the Horizon",
+        "album_title": "Suicide Season",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/5d/BMTH_Suicide_Season.png",
+        "release_date": "2008-09-29",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Bring Me the Horizon",
+        "album_title": "There Is a Hell Believe Me I've Seen It. There Is a Heaven Let's Keep It a Secret.",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/82/BMTH_There_Is_a_Hell.png",
+        "release_date": "2010-10-04",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Bullet for My Valentine",
+        "album_title": "The Poison",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f8/Thepoison.jpg",
+        "release_date": "2005-10-03",
+        "genres": [
+            "Melodic metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Bullet for My Valentine",
+        "album_title": "Scream Aim Fire",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b9/Bullet_For_My_Valentine_-_Scream%2C_Aim%2C_Fire.jpg",
+        "release_date": "2008-01-28",
+        "genres": [
+            "Thrash metal",
+            "Melodic metalcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Bullet for My Valentine",
+        "album_title": "Fever",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1a/Bulletfever.jpg",
+        "release_date": "2010-04-26",
+        "genres": [
+            "Heavy metal",
+            "Melodic metalcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Bayside",
+        "album_title": "Bayside",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/ee/Bayside_album.png",
+        "release_date": "2005-08-23",
+        "genres": [
+            "Punk rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Bayside",
+        "album_title": "Vacancy",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/ea/Bayside-vacancyalbumcover.jpg",
+        "release_date": "2016-08-19",
+        "genres": [
+            "Indie rock",
+            "Power pop",
+            "Punk rock"
+        ],
+        "owned": false
     }
 ]
