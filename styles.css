@@ -38,7 +38,7 @@ input:focus, select:focus, .reset:focus-visible { outline: 2px solid var(--accen
 .cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .cover span { padding: 20px; text-align: center; font-size: .9rem; }
 .card-body { padding: 14px; }
-.artist { overflow: hidden; margin: 0 0 5px; color: var(--accent); font-size: .9rem; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+.artist { overflow: hidden; margin: 0 0 5px; color: var(--muted); font-size: .9rem; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
 .album { margin: 0; font-size: 1rem; line-height: 1.35; }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 12px; color: var(--muted); font-size: .78rem; }
 .tag { padding: 4px 7px; border: 1px solid #343a46; border-radius: 99px; }
