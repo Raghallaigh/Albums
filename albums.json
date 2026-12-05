@@ -971,5 +971,197 @@
             "Indie folk"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Dance Gavin Dance",
+        "album_title": "Downtown Battle Mountain",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a7/Downtownbattle.jpg",
+        "release_date": "2007-05-15",
+        "genres": [
+            "Post-hardcore",
+            "Math rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Dance Gavin Dance",
+        "album_title": "Happiness",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/ba/Dance_gavin_dance_happiness.jpg",
+        "release_date": "2009-06-09",
+        "genres": [
+            "Post-hardcore",
+            "Math rock",
+            "Experimental rock",
+            "Emo",
+            "Funk rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Dayseeker",
+        "album_title": "Origin",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/c2/Dayseeker_Origin_cover_artwork.jpg",
+        "release_date": "2015-04-21",
+        "genres": [
+            "Post-hardcore",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Defeater",
+        "album_title": "Travels",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/da/TravelsDefeater.jpg",
+        "release_date": "2008-09-16",
+        "genres": [
+            "Melodic hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Defeater",
+        "album_title": "Empty Days & Sleepless Nights",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/bc/Defeater_-_Empty_Days_and_Sleepless_Nights.jpg",
+        "release_date": "2011-03-08",
+        "genres": [
+            "Melodic hardcore",
+            "Post-hardcore",
+            "Acoustic"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Defeater",
+        "album_title": "Letters Home",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/d1/LettersHomeDefeater.jpg",
+        "release_date": "2013-07-16",
+        "genres": [
+            "Melodic hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Defeater",
+        "album_title": "Abandoned",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a9/Abandoned_by_Defeater_%28album_cover%29.jpg",
+        "release_date": "2015-08-28",
+        "genres": [
+            "Melodic hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Deftones",
+        "album_title": "Around the Fur",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/21/Deftones_-_Around_the_Fur.jpg",
+        "release_date": "1997-10-28",
+        "genres": [
+            "Alternative metal",
+            "Nu metal",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Deftones",
+        "album_title": "White Pony",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/16/Deftones_-_White_Pony-greycoverart.jpg",
+        "release_date": "2000-06-20",
+        "genres": [
+            "Alternative metal",
+            "Nu metal",
+            "Art rock",
+            "Post-rock",
+            "Shoegaze"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Destroy Rebuild Until God Shows",
+        "album_title": "D.R.U.G.S.",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a4/D.R.U.G.S._self-titled.png",
+        "release_date": "2011-02-22",
+        "genres": [
+            "Post-hardcore",
+            "Alternative rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Deviloof",
+        "album_title": "Devil's Proof",
+        "album_art": "https://archive.org/download/mbid-82db31c6-abfb-44f0-bc5f-2e252c63719b/mbid-82db31c6-abfb-44f0-bc5f-2e252c63719b-33446303230_thumb250.jpg",
+        "release_date": "2017",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Deviloof",
+        "album_title": "Oni",
+        "album_art": "https://dn710109.ca.archive.org/0/items/mbid-7599e9af-1556-48cd-88f6-b391854c73d3/mbid-7599e9af-1556-48cd-88f6-b391854c73d3-29270520821_thumb250.jpg",
+        "release_date": "2019",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Dexcore",
+        "album_title": "[METEMPSYCHOSIS.]",
+        "album_art": "https://dn721805.ca.archive.org/0/items/mbid-71b178ff-85cf-442a-a94a-9a9359f508b0/mbid-71b178ff-85cf-442a-a94a-9a9359f508b0-35594774664_thumb250.jpg",
+        "release_date": "2020",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Dexcore",
+        "album_title": "-18-",
+        "album_art": "https://dn721605.ca.archive.org/0/items/mbid-31b5b9c2-f0d4-4a32-8e90-fb1561e7773c/mbid-31b5b9c2-f0d4-4a32-8e90-fb1561e7773c-32927940288_thumb250.jpg",
+        "release_date": "2021",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Dir En Grey",
+        "album_title": "Kisō",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/66/Kisou.jpg",
+        "release_date": "2002-01-30",
+        "genres": [
+            "Experimental rock",
+            "Industrial rock",
+            "Nu metal",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Driftless Pony Club",
+        "album_title": "Magnicifent",
+        "album_art": "https://dn710004.ca.archive.org/0/items/mbid-481a8b59-9245-4d0e-ada8-29fa5a6f6f99/mbid-481a8b59-9245-4d0e-ada8-29fa5a6f6f99-29394746469_thumb250.jpg",
+        "release_date": "2012",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Drop Dead, Gorgeous",
+        "album_title": "In Vogue",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/0e/In_Vogue.jpg",
+        "release_date": "2006-05-02",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Drowning Pool",
+        "album_title": "Sinner",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/4f/DrowningpoolsinnerAP.JPG",
+        "release_date": "2001-06-05",
+        "genres": [
+            "Nu metal",
+            "Alternative metal"
+        ],
+        "owned": false
     }
 ]
