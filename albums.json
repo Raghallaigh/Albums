@@ -861,5 +861,115 @@
             "Experimental hip hop"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Coldrain",
+        "album_title": "The Side Effects",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/ba/Coldrain_-_The_Side_Effects.jpg",
+        "release_date": "2019-08-28",
+        "genres": [
+            "Post-hardcore",
+            "Nu metal",
+            "Metalcore",
+            "Alternative metal",
+            "Alternative rock",
+            "Hard rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Counterparts",
+        "album_title": "The Difference Between Hell and Home",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f4/The_Difference_Between_Hell_and_Home.jpg",
+        "release_date": "2013-07-23",
+        "genres": [
+            "Melodic hardcore",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Creeper",
+        "album_title": "Eternity, in Your Arms",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/ca/EternityInYourArms.jpg",
+        "release_date": "2017-03-24",
+        "genres": [
+            "Horror punk",
+            "Punk rock",
+            "Gothic rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Crossfaith",
+        "album_title": "Apocalyze",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/89/CrossfaithApocalyze.png",
+        "release_date": "2013-09-04",
+        "genres": [
+            "Metalcore",
+            "Electronicore",
+            "Industrial metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Crossfaith",
+        "album_title": "Ex Machina",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/2d/CrossfaithExMachina.jpg",
+        "release_date": "2018-08-01",
+        "genres": [
+            "Electronicore",
+            "Alternative metal",
+            "Nu metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Crown the Empire",
+        "album_title": "The Fallout",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/48/Crown_the_Empire_-_The_Fallout.jpg",
+        "release_date": "2012-11-19",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore",
+            "Electronicore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Crown the Empire",
+        "album_title": "Retrograde",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/48/Crown_the_Empire_-_Retrograde.jpg",
+        "release_date": "2016-07-22",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Crywank",
+        "album_title": "James Is Going to Die Soon",
+        "album_art": "https://dn711107.ca.archive.org/0/items/mbid-d003941d-4c94-412f-b734-a04e5c833ae8/mbid-d003941d-4c94-412f-b734-a04e5c833ae8-7826911723_thumb250.jpg",
+        "release_date": "2010",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Crywank",
+        "album_title": "Narcissist on the Verge of a Nervous Breakdown",
+        "album_art": "https://dn710609.ca.archive.org/0/items/mbid-04378570-4514-41dc-8d21-9aba63dfa2e9/mbid-04378570-4514-41dc-8d21-9aba63dfa2e9-8207102921_thumb250.jpg",
+        "release_date": "2012",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Crywank",
+        "album_title": "Tomorrow Is Nearly Yesterday and Everyday Is Stupid",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/4b/Crywank_-_Tomorrow_Is_Nearly_Yesterday.png",
+        "release_date": "2013-11-07",
+        "genres": [
+            "Anti-folk",
+            "Indie folk"
+        ],
+        "owned": false
     }
 ]
