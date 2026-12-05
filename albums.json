@@ -567,5 +567,201 @@
             "Punk rock"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Beartooth",
+        "album_title": "Disgusting",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/54/Beartooth%2C_Disgusting_Album_Art.jpeg",
+        "release_date": "2014-06-10",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Ben Quad",
+        "album_title": "I'm Scared That's All There Is",
+        "album_art": "https://dn720703.ca.archive.org/0/items/mbid-0c970966-0d0b-4acd-be08-b5cb7f596f04/mbid-0c970966-0d0b-4acd-be08-b5cb7f596f04-34113301571.jpg",
+        "release_date": "2022",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Betraying the Martyrs",
+        "album_title": "Breathe in Life",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f2/BTMbreatheinlife.jpg",
+        "release_date": "2011-09-20",
+        "genres": [
+            "Deathcore",
+            "Metalcore",
+            "Symphonic metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Betraying the Martyrs",
+        "album_title": "The Resilient",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/4b/BTMTheResilient.jpg",
+        "release_date": "2017-01-27",
+        "genres": [
+            "Metalcore",
+            "Symphonic metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Blink-182",
+        "album_title": "Enema of the State",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a6/Blink-182_-_Enema_of_the_State_cover.jpg",
+        "release_date": "1999-06-01",
+        "genres": [
+            "Pop-punk",
+            "Skate punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Blink-182",
+        "album_title": "Take Off Your Pants and Jacket",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/de/Blink-182_-_Take_Off_Your_Pants_and_Jacket_cover.jpg",
+        "release_date": "2001-06-12",
+        "genres": [
+            "Pop-punk",
+            "Punk rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Blink-182",
+        "album_title": "Blink-182",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/8f/Blink-182_-_Blink-182_cover.jpg",
+        "release_date": "2003-11-18",
+        "genres": [
+            "Alternative rock",
+            "Pop-punk",
+            "Post-hardcore",
+            "Emo",
+            "New wave"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Blue October",
+        "album_title": "History for Sale",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7d/Blue_October_-_History_for_Sale.jpg",
+        "release_date": "2003-04-08",
+        "genres": [
+            "Alternative rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Blue October",
+        "album_title": "Foiled",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/37/Foiled_pop.jpg",
+        "release_date": "2006-04-04",
+        "genres": [
+            "Alternative rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Bo Burnham",
+        "album_title": "Words Words Words",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/60/BoWordsWordsWords.jpg",
+        "release_date": "2010-10-19",
+        "genres": [
+            "Comedy"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Bo Burnham",
+        "album_title": "what.",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/c4/Bo_Burnham_what.jpeg",
+        "release_date": "2013-12-17",
+        "genres": [
+            "Comedy"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Bo Burnham",
+        "album_title": "Inside",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/ca/Inside_the_songs.jpeg",
+        "release_date": "2021-06-10",
+        "genres": [
+            "Comedy",
+            "Synth-pop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Boston Manor",
+        "album_title": "Be Nothing",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/56/Benothing.jpg",
+        "release_date": "2016-09-30",
+        "genres": [
+            "Pop-punk",
+            "Emo",
+            "Emo pop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Boston Manor",
+        "album_title": "Welcome to the Neighbourhood",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/65/Welcome_to_the_Neighbourhood.jpg",
+        "release_date": "2018-09-07",
+        "genres": [
+            "Alternative rock",
+            "Grunge",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Brand New",
+        "album_title": "Your Favorite Weapon",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/4c/Your_Favorite_Weapon.jpg",
+        "release_date": "2001-10-09",
+        "genres": [
+            "Pop-punk",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Brand New",
+        "album_title": "Deja Entendu",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7b/Brand_New_Deja_Entendu.jpg",
+        "release_date": "2003-06-17",
+        "genres": [
+            "Emo",
+            "Alternative rock",
+            "Pop-punk",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Brand New",
+        "album_title": "The Devil and God Are Raging Inside Me",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6e/Thedevilandgodareraginginsideme.jpg",
+        "release_date": "2006-11-21",
+        "genres": [
+            "Alternative rock",
+            "Emo",
+            "Indie rock",
+            "Post-hardcore",
+            "Art rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Broadway",
+        "album_title": "Kingdoms",
+        "album_art": "https://dn710805.ca.archive.org/0/items/mbid-a9ff7952-0e93-402d-a0d3-cb761d69e0cd/mbid-a9ff7952-0e93-402d-a0d3-cb761d69e0cd-44755850812_thumb250.jpg",
+        "release_date": "2009",
+        "genres": [],
+        "owned": false
     }
 ]
