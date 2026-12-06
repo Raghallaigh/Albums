@@ -1163,5 +1163,192 @@
             "Alternative metal"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Egypt Central",
+        "album_title": "Egypt Central",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1e/Egypt_Central_Re-Release.jpg",
+        "release_date": "2005-04-26",
+        "genres": [
+            "Alternative metal",
+            "Nu metal",
+            "Post-grunge"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Emery",
+        "album_title": "The Weak's End",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/24/The_Weak%27s_End_2.jpg",
+        "release_date": "2004-01-15",
+        "genres": [
+            "Post-hardcore",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Enter Shikari",
+        "album_title": "Take to the Skies",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6e/Taketotheskies2.jpg",
+        "release_date": "2007-03-19",
+        "genres": [
+            "Post-hardcore",
+            "Electronicore",
+            "Metalcore",
+            "Trance"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Enter Shikari",
+        "album_title": "Common Dreads",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6c/Commondreads1.jpg",
+        "release_date": "2009-06-15",
+        "genres": [
+            "Electronicore",
+            "Post-hardcore",
+            "Alternative rock",
+            "Drum and bass",
+            "Trance"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Enter Shikari",
+        "album_title": "A Flash Flood of Colour",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/74/Aflashfloodofcolourcover.jpg",
+        "release_date": "2012-01-16",
+        "genres": [
+            "Post-hardcore",
+            "Electronicore",
+            "Dubstep",
+            "Drum and bass",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Erra",
+        "album_title": "Erra",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/01/Erra_Self-Titled_cover.jpg",
+        "release_date": "2021-03-19",
+        "genres": [
+            "Progressive metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Every Time I Die",
+        "album_title": "Last Night in Town",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/86/Last_Night_in_Town_2004.jpg",
+        "release_date": "2001-08-14",
+        "genres": [
+            "Metalcore",
+            "Mathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Every Time I Die",
+        "album_title": "Hot Damn!",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/82/Hot_Damn%21_%28Every_Time_I_Die_album_-_cover_art%29.jpg",
+        "release_date": "2003-07-01",
+        "genres": [
+            "Metalcore",
+            "Hardcore punk"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Every Time I Die",
+        "album_title": "Gutter Phenomenon",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/62/Gutterphenom.JPG",
+        "release_date": "2005-08-23",
+        "genres": [
+            "Hardcore punk",
+            "Southern rock",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Every Time I Die",
+        "album_title": "The Big Dirty",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/ff/Etid_thebigdirty.jpg",
+        "release_date": "2007-09-04",
+        "genres": [
+            "Metalcore",
+            "Southern rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Every Time I Die",
+        "album_title": "New Junk Aesthetic",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7a/EveryTimeIDIeNewJunkAesthetic.jpg",
+        "release_date": "2009-09-15",
+        "genres": [
+            "Metalcore",
+            "Southern rock",
+            "Hardcore punk",
+            "Post-hardcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Every Time I Die",
+        "album_title": "Ex Lives",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/ed/Ex-LivesCoverETID.jpg",
+        "release_date": "2012-03-06",
+        "genres": [
+            "Metalcore",
+            "Southern rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Every Time I Die",
+        "album_title": "From Parts Unknown",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/00/From_Parts_Unknown_Cover%2C_Every_Time_I_Die.jpg",
+        "release_date": "2014-07-01",
+        "genres": [
+            "Metalcore",
+            "Southern rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Every Time I Die",
+        "album_title": "Low Teens",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7a/Every-Time-I-Die-Low-Teens.jpg",
+        "release_date": "2016-09-23",
+        "genres": [
+            "Metalcore",
+            "Southern rock",
+            "Hardcore punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Every Time I Die",
+        "album_title": "Radical",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/5f/Every_Time_I_Die_-_Radical.png",
+        "release_date": "2021-10-22",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore",
+            "Stoner rock",
+            "Noise rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Eyes Set to Kill",
+        "album_title": "Reach",
+        "album_art": "https://dn710109.ca.archive.org/0/items/mbid-6deb7aa0-2606-4321-8e85-ef793f15c41e/mbid-6deb7aa0-2606-4321-8e85-ef793f15c41e-34381289102_thumb250.jpg",
+        "release_date": "2008",
+        "genres": [],
+        "owned": true
     }
 ]
