@@ -616,7 +616,7 @@
             "Pop-punk",
             "Skate punk"
         ],
-        "owned": false
+        "owned": true
     },
     {
         "album_artist": "Blink-182",
@@ -641,7 +641,7 @@
             "Emo",
             "New wave"
         ],
-        "owned": false
+        "owned": true
     },
     {
         "album_artist": "Blue October",
@@ -1061,7 +1061,7 @@
             "Nu metal",
             "Post-hardcore"
         ],
-        "owned": false
+        "owned": true
     },
     {
         "album_artist": "Deftones",
@@ -1075,7 +1075,7 @@
             "Post-rock",
             "Shoegaze"
         ],
-        "owned": false
+        "owned": true
     },
     {
         "album_artist": "Destroy Rebuild Until God Shows",
@@ -1464,7 +1464,7 @@
         "release_date": "2008-12-10",
         "genres": [
             "Pop",
-            "Power-pop",
+            "Power pop",
             "Pop rock",
             "Pop-punk",
             "Alternative rock"
@@ -3116,6 +3116,193 @@
         "album_art": "https://dn710200.ca.archive.org/0/items/mbid-e9d8073a-3b03-45ba-97e4-93148aab1191/mbid-e9d8073a-3b03-45ba-97e4-93148aab1191-21499651274_thumb250.jpg",
         "release_date": "2018-10-12",
         "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Panic! at the Disco",
+        "album_title": "A Fever You Can't Sweat Out",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/e2/PanicAtTheDisco-FeverCover.jpg",
+        "release_date": "2005-09-27",
+        "genres": [
+            "Pop-punk",
+            "Emo",
+            "Baroque pop",
+            "Dance punk",
+            "Alternative rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Parkway Drive",
+        "album_title": "Killing with a Smile",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/09/Killingwithasmile.jpg",
+        "release_date": "2005-09-12",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Parkway Drive",
+        "album_title": "Horizons",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/46/Parkway_Drive_-_Horizons.jpg",
+        "release_date": "2007-10-06",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Parkway Drive",
+        "album_title": "Deep Blue",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/01/ParkwayDriveDeepBlue.jpg",
+        "release_date": "2010-06-29",
+        "genres": [
+            "Metalcore",
+            "Deathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Radiohead",
+        "album_title": "Pablo Honey",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/0f/Radiohead.pablohoney.albumart.jpg",
+        "release_date": "1993-02-22",
+        "genres": [
+            "Alternative rock",
+            "Grunge"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Radiohead",
+        "album_title": "Pablo Honey",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/0f/Radiohead.pablohoney.albumart.jpg",
+        "release_date": "1993-02-22",
+        "genres": [
+            "Alternative rock",
+            "Grunge"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Radiohead",
+        "album_title": "OK Computer",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/ba/Radioheadokcomputer.png",
+        "release_date": "1997-05-21",
+        "genres": [
+            "Alternative rock",
+            "Art rock",
+            "Post-britpop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Radiohead",
+        "album_title": "Kid A",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/02/Radioheadkida.png",
+        "release_date": "2000-10-02",
+        "genres": [
+            "Alternative rock",
+            "Art rock",
+            "Post-britpop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Real Friends",
+        "album_title": "Maybe This Place Is the Same and We're Just Changing",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/cf/Real_Friends_-_Maybe_This_Place_Is_The_Same_And_We%27re_Just_Changing_%28album%29.jpeg",
+        "release_date": "2014-07-22",
+        "genres": [
+            "Pop-punk",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Remo Drive",
+        "album_title": "Greatest Hits",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1d/Remo_Drive_Greatest_Hits.jpg",
+        "release_date": "2017-03-16",
+        "genres": [
+            "Emo",
+            "Punk rock",
+            "Pop-punk",
+            "Garage rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Reuben",
+        "album_title": "Racecar Is Racecar Backwards",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/cd/RacecarIsRacecarBackwards.jpg",
+        "release_date": "2004-06-21",
+        "genres": [
+            "Post-hardcore",
+            "Alternative metal",
+            "Alternative rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Reuben",
+        "album_title": "Very Fast Very Dangerous",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/2d/Reuben-VeryFastVeryDangerous.jpg",
+        "release_date": "2005-09-12",
+        "genres": [
+            "Rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Reuben",
+        "album_title": "In Nothing We Trust",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7d/In_Nothing_We_Trust.jpg",
+        "release_date": "2007-06-25",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Rise Against",
+        "album_title": "Siren Song of the Counter Culture",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/80/Rise_Against_Siren_Song_of_the_Counter_Culture.jpg",
+        "release_date": "2004-08-10",
+        "genres": [
+            "Melodic hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Rise Against",
+        "album_title": "The Sufferer & the Witness",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/73/Rise_Against_-_The_Sufferer_%26_The_Witness.jpg",
+        "release_date": "2006-07-04",
+        "genres": [
+            "Melodic hardcore",
+            "Punk rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Rise Against",
+        "album_title": "Appeal to Reason",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/df/ATRFinal.jpg",
+        "release_date": "2008-09-07",
+        "genres": [
+            "Melodic hardcore",
+            "Punk rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Rise Against",
+        "album_title": "Endgame",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/ce/Riseagainstendgame.jpg",
+        "release_date": "2011-03-15",
+        "genres": [
+            "Melodic hardcore"
+        ],
         "owned": false
     }
 ]
