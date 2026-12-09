@@ -2102,7 +2102,7 @@
     {
         "album_artist": "Joyce Manor",
         "album_title": "Never Hungover Again",
-        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/30/Joyce_manor_self_titled_artwork.jpg",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b7/Joyce_Manor_Never_Hungover_Again.png",
         "release_date": "2014-07-22",
         "genres": [
             "Punk rock",
@@ -2263,6 +2263,463 @@
         "release_date": "2008-03-18",
         "genres": [
             "Indie rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Linkin Park",
+        "album_title": "Hybrid Theory",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/2a/Linkin_Park_Hybrid_Theory_Album_Cover.jpg",
+        "release_date": "2000-10-24",
+        "genres": [
+            "Nu metal",
+            "Rap metal",
+            "Rap rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Linkin Park",
+        "album_title": "Reanimation",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7b/Linkin_park_reanimation.jpg",
+        "release_date": "2002-07-30",
+        "genres": [
+            "Nu metal",
+            "Rap metal",
+            "Rap rock",
+            "Hip hop",
+            "Electronic"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Linkin Park",
+        "album_title": "Meteora",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/0c/Linkin_Park_Meteora_Album_Cover.jpg",
+        "release_date": "2003-03-25",
+        "genres": [
+            "Nu metal",
+            "Rap metal",
+            "Rap rock",
+            "Alternative rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Linkin Park",
+        "album_title": "Minutes to Midnight",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7a/Minutes_to_Midnight_cover.jpg",
+        "release_date": "2007-05-14",
+        "genres": [
+            "Alternative rock",
+            "Alternative metal",
+            "Hard rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Make Them Suffer",
+        "album_title": "Old Souls",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/67/MakeThemSufferOldSouls.jpg",
+        "release_date": "2015-05-28",
+        "genres": [
+            "Deathcore",
+            "Blackened death metal",
+            "Progressive metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Make Them Suffer",
+        "album_title": "How to Survive a Funeral",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/8e/Make_Them_Suffer_-_How_to_Survive_a_Funeral.png",
+        "release_date": "2020-06-19",
+        "genres": [
+            "Symphonic deathcore",
+            "Djent",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Make Them Suffer",
+        "album_title": "Make Them Suffer",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/5e/Make_Them_Suffer_-_Make_Them_Suffer.png",
+        "release_date": "2024-11-08",
+        "genres": [
+            "Metalcore",
+            "Deathcore",
+            "Djent"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Mallory Knox",
+        "album_title": "Signals",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/63/Signals_malloryknox.jpg",
+        "release_date": "2013-01-21",
+        "genres": [
+            "Alternative rock",
+            "Pop rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Mansions",
+        "album_title": "Dig Up the Dead",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/58/Mansions_-_Dig_Up_The_Dead_%28Standard%29.jpg",
+        "release_date": "2011-04-05",
+        "genres": [
+            "Alternative rock",
+            "Indie rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Mayday Parade",
+        "album_title": "A Lesson in Romantics",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/53/Mpalircover.jpg",
+        "release_date": "2007-07-10",
+        "genres": [
+            "Pop-punk",
+            "Emo",
+            "Alternative rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Mayday Parade",
+        "album_title": "Anywhere but Here",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7e/Anywhere_But_Here_%28Mayday_Parade_album_-_cover_art%29.jpg",
+        "release_date": "2009-10-06",
+        "genres": [
+            "Pop-punk",
+            "Emo",
+            "Pop rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Mayday Parade",
+        "album_title": "Mayday Parade",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/cc/MAYDAYPARADE.jpg",
+        "release_date": "2011-10-04",
+        "genres": [
+            "Pop-punk",
+            "Pop rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "McCafferty",
+        "album_title": "Beachboy",
+        "album_art": "https://dn711006.ca.archive.org/0/items/mbid-b4f1d7e8-cae4-4166-85cf-0f91320bec6f/mbid-b4f1d7e8-cae4-4166-85cf-0f91320bec6f-17566882997_thumb250.jpg",
+        "release_date": "2014",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Me Vs Hero",
+        "album_title": "Days That Shape Our Lives",
+        "album_art": "https://dn721506.ca.archive.org/0/items/mbid-4d3b8429-0490-48bc-a017-d15f947f8e4a/mbid-4d3b8429-0490-48bc-a017-d15f947f8e4a-10599996813_thumb250.jpg",
+        "release_date": "2010",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Memphis May Fire",
+        "album_title": "The Hollow",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/da/MMF_the_hollow.jpg",
+        "release_date": "2011-04-26",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Memphis May Fire",
+        "album_title": "Challenger",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/5a/Memphis_May_Fire_Challenger.jpg",
+        "release_date": "2012-06-26",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Microwave",
+        "album_title": "Stovall",
+        "album_art": "https://dn711106.ca.archive.org/0/items/mbid-c45686be-a6bd-4eb5-8e43-564f14e426cb/mbid-c45686be-a6bd-4eb5-8e43-564f14e426cb-20716193367_thumb250.jpg",
+        "release_date": "2014",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Microwave",
+        "album_title": "Much Love",
+        "album_art": "https://dn711300.ca.archive.org/0/items/mbid-435b77f3-24a9-4fc3-95b4-ac5dfb36d940/mbid-435b77f3-24a9-4fc3-95b4-ac5dfb36d940-20716186303_thumb250.jpg",
+        "release_date": "2016",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Modern Baseball",
+        "album_title": "Sports",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/9c/Sports_Modern_Baseball_album.jpg",
+        "release_date": "2012-11-27",
+        "genres": [
+            "Emo",
+            "Pop-punk",
+            "Folk punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Modern Baseball",
+        "album_title": "You're Gonna Miss It All",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/4a/Modern_Baseball_You%27re_Gonna_Miss_It_All.png",
+        "release_date": "2014-02-11",
+        "genres": [
+            "Emo",
+            "Indie rock",
+            "Folk rock",
+            "Indie folk",
+            "Pop-punk",
+            "Folk punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Moose Blood",
+        "album_title": "I'll Keep You in Mind, From Time to Time",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7d/IKYIMFT2T.jpg",
+        "release_date": "2014-10-07",
+        "genres": [
+            "Emo",
+            "Pop-punk",
+            "Indie rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "More Than Life",
+        "album_title": "Love Let Me Go",
+        "album_art": "https://dn710300.ca.archive.org/0/items/mbid-2ab070f2-a0ea-419a-80c7-d2b76317f845/mbid-2ab070f2-a0ea-419a-80c7-d2b76317f845-44693930682_thumb250.jpg",
+        "release_date": "2010",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "More Than Life",
+        "album_title": "What’s Left Of Me",
+        "album_art": "https://ia800408.us.archive.org/12/items/mbid-7b95524d-ac6b-4779-87f2-d5671a10c6bf/mbid-7b95524d-ac6b-4779-87f2-d5671a10c6bf-35341100135_thumb250.jpg",
+        "release_date": "2014",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Motion City Soundtrack",
+        "album_title": "I Am the Movie",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b0/Motion_City_Soundtrack_-_I_Am_the_Movie_cover.jpg",
+        "release_date": "2003-06-24",
+        "genres": [
+            "Pop-punk",
+            "Alternative rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Motion City Soundtrack",
+        "album_title": "Commit This to Memory",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b0/Motion_City_Soundtrack_-_Commit_This_to_Memory_cover.jpg",
+        "release_date": "2005-06-07",
+        "genres": [
+            "Emo",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Motion City Soundtrack",
+        "album_title": "My Dinosaur Life",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/20/Motion_City_Soundtrack_-_My_Dinosaur_Life_cover.jpg",
+        "release_date": "2010-01-19",
+        "genres": [
+            "Emo",
+            "Pop-punk",
+            "Power pop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Motionless in White",
+        "album_title": "Creatures",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/e7/Motionless_in_white_creatures.jpg",
+        "release_date": "2010-10-12",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore",
+            "Shock rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Motionless in White",
+        "album_title": "Infamous",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/da/Motionless_in_white_infamous.jpg",
+        "release_date": "2012-11-13",
+        "genres": [
+            "Industrial metal",
+            "Gothic metal",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Motionless in White",
+        "album_title": "Reincarnate",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/ea/Motionless_in_white_reincarnate.jpg",
+        "release_date": "2014-09-16",
+        "genres": [
+            "Industrial metal",
+            "Melodic metalcore",
+            "Gothic metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Motionless in White",
+        "album_title": "Graveyard Shift",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/88/GraveyardShift.jpg",
+        "release_date": "2017-05-05",
+        "genres": [
+            "Metalcore",
+            "Nu metal",
+            "Industrial metal",
+            "Alternative metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Motionless in White",
+        "album_title": "Disguise",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b1/DisguiseMIWcover.jpg",
+        "release_date": "2019-06-07",
+        "genres": [
+            "Metalcore",
+            "Gothic metal",
+            "Industrial metal",
+            "Nu metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Motionless in White",
+        "album_title": "Scoring the End of the World",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f0/MIWScoring.jpg",
+        "release_date": "2020-06-10",
+        "genres": [
+            "Industrial metal",
+            "Metalcore",
+            "Gothic metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Motionless in White",
+        "album_title": "Decades",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/87/Decades-MIW.jpg",
+        "release_date": "2026-07-17",
+        "genres": [
+            "Metalcore",
+            "Melodic metalcore",
+            "Alternative metal",
+            "Hard rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Movements",
+        "album_title": "Feel Something",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/84/Feel_something.jpg",
+        "release_date": "2017-10-20",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Indie rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "My Chemical Romance",
+        "album_title": "I Brought You My Bullets, You Brought Me Your Love",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/35/I_Brought_You_My_Bullets%2C_You_Brought_Me_Your_Love_cover.jpg",
+        "release_date": "2002-07-23",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Punk rock",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "My Chemical Romance",
+        "album_title": "Three Cheers for Sweet Revenge",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/14/Three_cheers_clean.jpg",
+        "release_date": "2004-06-08",
+        "genres": [
+            "Emo",
+            "Alternative rock",
+            "Pop-punk",
+            "Post-hardcore",
+            "Punk rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "My Chemical Romance",
+        "album_title": "The Black Parade",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/ea/Blackparadecover.jpg",
+        "release_date": "2006-10-23",
+        "genres": [
+            "Emo",
+            "Alternative rock",
+            "Pop-punk",
+            "Hard rock",
+            "Punk rock",
+            "Glam rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "My First Story",
+        "album_title": "Antithese",
+        "album_art": "https://ia800709.us.archive.org/32/items/mbid-5385af51-82c8-41a4-82d8-03e27d42c2ab/mbid-5385af51-82c8-41a4-82d8-03e27d42c2ab-14750070446_thumb250.jpg",
+        "release_date": "2016-06-29",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "My First Story",
+        "album_title": "S·S·S",
+        "album_art": "https://ia600703.us.archive.org/18/items/mbid-8986b13b-5686-4f85-bc44-f766da4318bc/mbid-8986b13b-5686-4f85-bc44-f766da4318bc-46648686845_thumb250.jpg",
+        "release_date": "2018-10-17",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "My Ticket Home",
+        "album_title": "Strangers Only",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/c8/Strangers_Only.jpg",
+        "release_date": "2013-09-03",
+        "genres": [
+            "Nu metal",
+            "Metalcore"
         ],
         "owned": false
     }
