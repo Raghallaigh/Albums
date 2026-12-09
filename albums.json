@@ -4751,5 +4751,17 @@
             "Metalcore"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "MONACA",
+        "album_title": "NieR: Automata Original Soundtrack",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a5/NierAutomataOST.jpg",
+        "release_date": "2017-03-29",
+        "genres": [
+            "New Age",
+            "Classical",
+            "Orchestra"
+        ],
+        "owned": false
     }
 ]
