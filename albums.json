@@ -2722,5 +2722,58 @@
             "Metalcore"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Nekrogoblikon",
+        "album_title": "Heavy Meta",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/25/Nekrogoblikon_Heavy_Meta.jpg",
+        "release_date": "2015-06-02",
+        "genres": [
+            "Melodic death metal",
+            "Symphonic power metal",
+            "Folk metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "NF",
+        "album_title": "Mansion",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/42/Mansion_by_NF.png",
+        "release_date": "2015-03-31",
+        "genres": [
+            "Christian hip hop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "NF",
+        "album_title": "Therapy Session",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a5/Therapy_Session_by_NF.jpg",
+        "release_date": "2016-04-22",
+        "genres": [
+            "Hip hop",
+            "Christian hip hop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "NF",
+        "album_title": "Perception",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/bf/Nf_perception_album_cover.jpg",
+        "release_date": "2017-10-06",
+        "genres": [
+            "Hip hop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "NF",
+        "album_title": "The Search",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1b/NF_-_The_Search.png",
+        "release_date": "2019-07-26",
+        "genres": [
+            "Hip hop"
+        ],
+        "owned": false
     }
 ]
