@@ -2881,5 +2881,241 @@
         "release_date": "2015",
         "genres": [],
         "owned": false
+    },
+    {
+        "album_artist": "Papa Roach",
+        "album_title": "Infest",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/48/Papa_Roach_Infest.jpg",
+        "release_date": "2000-04-25",
+        "genres": [
+            "Nu metal",
+            "Rap metal",
+            "Rap rock",
+            "Alternative metal",
+            "Funk metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Papa Roach",
+        "album_title": "Lovehatetragedy",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/c5/Papa_Roach_-_lovehatetragedy.jpg",
+        "release_date": "2002-06-18",
+        "genres": [
+            "Nu metal",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Papa Roach",
+        "album_title": "Getting Away with Murder",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7e/Gettingawaywithmurder.jpg",
+        "release_date": "2004-08-31",
+        "genres": [
+            "Nu metal",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Papa Roach",
+        "album_title": "The Paramour Sessions",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/3a/The_paramour_sessions.jpg",
+        "release_date": "2006-09-12",
+        "genres": [
+            "Hard rock",
+            "Alternative metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Papa Roach",
+        "album_title": "Metamorphosis",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b2/Papa_Roach_Album_Cover.jpg",
+        "release_date": "2009-03-24",
+        "genres": [
+            "Glam rock",
+            "Hard rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Papa Roach",
+        "album_title": "Crooked Teeth",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/11/PapaRoachCrookedTeeth.jpg",
+        "release_date": "2014-05-19",
+        "genres": [
+            "Nu metal",
+            "Alternative rock",
+            "Rap rock",
+            "Hard rock",
+            "Rap metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Passcode",
+        "album_title": "Clarity",
+        "album_art": "https://dn721808.ca.archive.org/0/items/mbid-1346dd97-a652-4f84-aae5-63e5803fcc24/mbid-1346dd97-a652-4f84-aae5-63e5803fcc24-22713575002_thumb250.jpg",
+        "release_date": "2019-04-03",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Pay Money to My Pain",
+        "album_title": "Gene",
+        "album_art": "https://dn710809.ca.archive.org/0/items/mbid-836167b8-5751-49c9-a544-8ce1c81c0509/mbid-836167b8-5751-49c9-a544-8ce1c81c0509-21127824194_thumb250.jpg",
+        "release_date": "2013-11-13",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Pentimento",
+        "album_title": "Pentimento",
+        "album_art": "https://dn710808.ca.archive.org/0/items/mbid-0c36a37b-7aac-4deb-83ce-23990e824d5a/mbid-0c36a37b-7aac-4deb-83ce-23990e824d5a-4802663465_thumb250.jpg",
+        "release_date": "2012",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Phinehas",
+        "album_title": "Thegodmachine",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/58/Thegodmachine.jpg",
+        "release_date": "2011-07-19",
+        "genres": [
+            "Metalcore",
+            "Christian metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Phinehas",
+        "album_title": "The Last Word Is Yours to Speak",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/c5/Thelastwordisyourstospeak.jpg",
+        "release_date": "2013-07-23",
+        "genres": [
+            "Metalcore",
+            "Christian metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Phinehas",
+        "album_title": "Till the End",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6f/Till_the_End_%28Phinehas%29.jpg",
+        "release_date": "2015-07-10",
+        "genres": [
+            "Metalcore",
+            "Christian metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Pianos Become the Teeth",
+        "album_title": "Old Pride",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/fc/Old_Pride.jpg",
+        "release_date": "2009-07-01",
+        "genres": [
+            "Post-hardcore",
+            "Post-rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Pianos Become the Teeth",
+        "album_title": "The Lack Long After",
+        "album_art": "https://dn721906.ca.archive.org/0/items/mbid-44e6f660-3d16-459e-8db0-fe70c884fc5f/mbid-44e6f660-3d16-459e-8db0-fe70c884fc5f-29909601346_thumb250.jpg",
+        "release_date": "2011",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Pierce the Veil",
+        "album_title": "A Flair for the Dramatic",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/46/A_Flair_for_the_Dramatic.jpg",
+        "release_date": "2007-06-26",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Progressive rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Pierce the Veil",
+        "album_title": "Selfish Machines",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/78/Selfish_Machines.jpg",
+        "release_date": "2010-06-21",
+        "genres": [
+            "Post-hardcore",
+            "Pop-punk",
+            "Experimental rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Pierce the Veil",
+        "album_title": "Collide with the Sky",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/99/CollidewiththeSkycover.jpg",
+        "release_date": "2012-07-17",
+        "genres": [
+            "Post-hardcore",
+            "Pop-punk",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Pierce the Veil",
+        "album_title": "Misadventures",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/48/Misadventures.jpg",
+        "release_date": "2016-05-13",
+        "genres": [
+            "Post-hardcore",
+            "Skate punk",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Pinegrove",
+        "album_title": "Everything So Far",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/80/Everything_So_Far_-_Pinegrove.jpg",
+        "release_date": "2014",
+        "genres": [
+            "Americana",
+            "Indie rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Polaris",
+        "album_title": "The Death of Me",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/86/The_Death_of_Me.jpg",
+        "release_date": "2020-02-21",
+        "genres": [
+            "Metalcore",
+            "Progressive metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Polyphia",
+        "album_title": "Muse",
+        "album_art": "https://dn710704.ca.archive.org/0/items/mbid-b4bf4d5e-f32c-4f00-810a-b474d52653ee/mbid-b4bf4d5e-f32c-4f00-810a-b474d52653ee-8684743889_thumb250.jpg",
+        "release_date": "2014-09-02",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Polyphia",
+        "album_title": "New Levels New Devils",
+        "album_art": "https://dn710200.ca.archive.org/0/items/mbid-e9d8073a-3b03-45ba-97e4-93148aab1191/mbid-e9d8073a-3b03-45ba-97e4-93148aab1191-21499651274_thumb250.jpg",
+        "release_date": "2018-10-12",
+        "genres": [],
+        "owned": false
     }
 ]
