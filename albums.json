@@ -4355,5 +4355,24 @@
             "Rap rock"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Vanna",
+        "album_title": "All Hell",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/68/All_Hell_cover.jpg",
+        "release_date": "2016-07-08",
+        "genres": [
+            "Post-hardcore",
+            "Hardcore punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Verse",
+        "album_title": "Aggression",
+        "album_art": "https://dn710700.ca.archive.org/0/items/mbid-e3000138-e28d-4370-b9a4-4f3fbbf16507/mbid-e3000138-e28d-4370-b9a4-4f3fbbf16507-3333178234_thumb250.jpg",
+        "release_date": "2008",
+        "genres": [],
+        "owned": false
     }
 ]
