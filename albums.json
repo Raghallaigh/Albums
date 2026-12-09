@@ -1945,5 +1945,132 @@
             "Emo"
         ],
         "owned": true
+    },
+    {
+        "album_artist": "Gallows",
+        "album_title": "Orchestra of Wolves",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/90/Gallows_-_Orchestra_of_Wolves_re-release_cover.jpg",
+        "release_date": "2006-09-25",
+        "genres": [
+            "Hardcore punk"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Gallows",
+        "album_title": "Grey Britain",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1f/Gallows_-_Grey_Britain_cover.jpg",
+        "release_date": "2009-05-02",
+        "genres": [
+            "Hardcore punk",
+            "Metalcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Good Charlotte",
+        "album_title": "The Young and the Hopeless",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/82/The_Young_and_the_Hopeless.jpg",
+        "release_date": "2002-10-01",
+        "genres": [
+            "Pop-punk",
+            "Emo"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "I Set My Friends on Fire",
+        "album_title": "You Can't Spell Slaughter Without Laughter",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/cf/You_Can%27t_Spell_Slaughter_Without_Laughter.jpg",
+        "release_date": "2002-10-01",
+        "genres": [
+            "Post-hardcore",
+            "Electronicore",
+            "Metalcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "I Killed the Prom Queen",
+        "album_title": "Music for the Recently Deceased",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/ce/Music_for_the_Recently_Deceased.jpg",
+        "release_date": "2006-11-14",
+        "genres": [
+            "Melodic metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Ice Nine Kills",
+        "album_title": "Safe Is Just a Shadow",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/8e/Safe_is_just_orig.jpg",
+        "release_date": "2010-07-12",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Ice Nine Kills",
+        "album_title": "The Predator Becomes the Prey",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/23/PredatorBecomesthePrey.jpg",
+        "release_date": "2014-01-21",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Ice Nine Kills",
+        "album_title": "Every Trick in the Book",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a2/EveryTrickintheBookcover.jpg",
+        "release_date": "2015-12-04",
+        "genres": [
+            "Metalcore",
+            "Symphonic metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Ice Nine Kills",
+        "album_title": "The Silver Scream",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/bd/Ice_Nine_Kills_%E2%80%93_The_Silver_Scream.png",
+        "release_date": "2018-10-05",
+        "genres": [
+            "Metalcore",
+            "Heavy metal",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Intervals",
+        "album_title": "The Shape of Colour",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/2e/IntervalsTheShapeOfColour.jpg",
+        "release_date": "2015-12-04",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Chelsea Grin",
+        "album_title": "Desolation of Eden",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/00/CG_-_DOE.jpg",
+        "release_date": "2010-02-16",
+        "genres": [
+            "Deathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Chelsea Grin",
+        "album_title": "My Damnation",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/85/Chelsea_Grin_My_Damnation.png",
+        "release_date": "2011-07-19",
+        "genres": [
+            "Deathcore"
+        ],
+        "owned": false
     }
 ]
