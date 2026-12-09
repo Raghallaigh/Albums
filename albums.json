@@ -4763,5 +4763,16 @@
             "Orchestra"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "The Amity Affliction",
+        "album_title": "Let the Ocean Take Me",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/57/Let_the_Ocean_Take_Me.jpg",
+        "release_date": "2014-06-06",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
     }
 ]
