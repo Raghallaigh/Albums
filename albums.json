@@ -4312,5 +4312,48 @@
             "Emo"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Underoath",
+        "album_title": "Define the Great Line",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/0f/Underoath-Defineregular.jpg",
+        "release_date": "2006-06-20",
+        "genres": [
+            "Metalcore",
+            "Post-metal",
+            "Post-hardcore",
+            "Emo"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Underoath",
+        "album_title": "Lost in the Sound of Separation",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a0/Uolitsos.jpg",
+        "release_date": "2008-09-02",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Unlucky Morpheus",
+        "album_title": "Unfinished",
+        "album_art": "https://dn710001.ca.archive.org/0/items/mbid-c836d7e4-9ff2-4f43-9714-8a9a09d5e746/mbid-c836d7e4-9ff2-4f43-9714-8a9a09d5e746-32669884092_thumb250.jpg",
+        "release_date": "2020-07-29",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Uverworld",
+        "album_title": "Bugright",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b2/Bugright.jpeg",
+        "release_date": "2007-02-21",
+        "genres": [
+            "Alternative rock",
+            "Rap rock"
+        ],
+        "owned": false
     }
 ]
