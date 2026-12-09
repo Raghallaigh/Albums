@@ -2775,5 +2775,111 @@
             "Hip hop"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Ocean Grove",
+        "album_title": "The Rhapsody Tapes",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/51/Ocean_Grove_The_Rhapsody_Tapes.jpg",
+        "release_date": "2017-02-03",
+        "genres": [
+            "Nu metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Of Mice & Men",
+        "album_title": "Of Mice & Men",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/97/Of_Mice_and_Men_album_cover.jpg",
+        "release_date": "2017-02-03",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Of Mice & Men",
+        "album_title": "The Flood",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/35/Of_Mice_%26_Men_The_Flood_cover.jpg",
+        "release_date": "2011-06-14",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Of Mice & Men",
+        "album_title": "Restoring Force",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b7/Restoring_Force.jpg",
+        "release_date": "2014-01-24",
+        "genres": [
+            "Nu metal",
+            "Alternative metal",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Miss May I",
+        "album_title": "Apologies Are for the Weak",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/8e/Apologiesarefortheweak.jpg",
+        "release_date": "2009-06-23",
+        "genres": [
+            "Metalcore",
+            "Deathcore",
+            "Melodic death metal",
+            "Thrash metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Miss May I",
+        "album_title": "Monument",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/82/Miss_may_i-monument_artwork.jpg",
+        "release_date": "2010-08-17",
+        "genres": [
+            "Melodic metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Miss May I",
+        "album_title": "At Heart",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/3d/MMI-at-heart-cover.jpg",
+        "release_date": "2012-06-12",
+        "genres": [
+            "Melodic metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Attack Attack!",
+        "album_title": "Someday Came Suddenly",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a2/Someday_Came_Suddenly.jpeg",
+        "release_date": "2008-11-11",
+        "genres": [
+            "Metalcore",
+            "Electronicore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "One Step Closer",
+        "album_title": "This Place You Know",
+        "album_art": "https://dn721509.ca.archive.org/0/items/mbid-eb97262c-9550-453c-9d3f-e7d4228e8fd5/mbid-eb97262c-9550-453c-9d3f-e7d4228e8fd5-39294529224_thumb250.jpg",
+        "release_date": "2021",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Oso Oso",
+        "album_title": "Real Stories of True People Who Kind of Looked Like Monsters",
+        "album_art": "https://dn711100.ca.archive.org/0/items/mbid-832251f7-49e9-4501-871f-b2aa88d7dc04/mbid-832251f7-49e9-4501-871f-b2aa88d7dc04-22557178678_thumb250.jpg",
+        "release_date": "2015",
+        "genres": [],
+        "owned": false
     }
 ]
