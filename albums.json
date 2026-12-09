@@ -2072,5 +2072,78 @@
             "Deathcore"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Jimmy Eat World",
+        "album_title": "Bleed American",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/37/Bleedamerican.jpg",
+        "release_date": "2001-07-24",
+        "genres": [
+            "Alternative rock",
+            "Emo pop",
+            "Pop-punk",
+            "Power pop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Joyce Manor",
+        "album_title": "Joyce Manor",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/30/Joyce_manor_self_titled_artwork.jpg",
+        "release_date": "2011-01-11",
+        "genres": [
+            "Punk rock",
+            "Indie rock",
+            "Pop-punk",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Joyce Manor",
+        "album_title": "Never Hungover Again",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/30/Joyce_manor_self_titled_artwork.jpg",
+        "release_date": "2014-07-22",
+        "genres": [
+            "Punk rock",
+            "Pop-punk",
+            "Indie rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Knocked Loose",
+        "album_title": "Laugh Tracks",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/d5/Laugh_trakcs.jpg",
+        "release_date": "2016-09-16",
+        "genres": [
+            "Metalcore",
+            "Hardcore punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Knocked Loose",
+        "album_title": "A Different Shade of Blue",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1b/Knocked_Loose_-_A_Different_Shade_of_Blue.jpg",
+        "release_date": "2019-08-23",
+        "genres": [
+            "Metalcore",
+            "Heavy hardcore",
+            "Sludge metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Knocked Loose",
+        "album_title": "You Won't Go Before You're Supposed To",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1f/You_Won%27t_Go_Before_You%27re_Supposed_To.jpg",
+        "release_date": "2024-05-10",
+        "genres": [
+            "Metalcore",
+            "Hardcore punk"
+        ],
+        "owned": true
     }
 ]
