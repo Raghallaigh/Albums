@@ -4496,5 +4496,282 @@
             "Alternative metal"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Yorushika",
+        "album_title": "So What?",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/96/So_What_cover_by_While_She_Sleeps.jpg",
+        "release_date": "2019-03-01",
+        "genres": [
+            "Metalcore",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Used",
+        "album_title": "The Used",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/3a/The_Used_%28album%29.jpg",
+        "release_date": "2002-06-25",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Melodic hardcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "The Used",
+        "album_title": "In Love and Death",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/98/In_Love_and_Death.jpg",
+        "release_date": "2004-09-28",
+        "genres": [
+            "Emo",
+            "Alternative rock",
+            "Punk rock",
+            "Post-hardcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "The Used",
+        "album_title": "Lies for the Liars",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/70/Lies_for_the_liars.jpg",
+        "release_date": "2007-05-22",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Pop-punk",
+            "Alternative rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "The Used",
+        "album_title": "Artwork",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/5c/The_Used_-_Artwork.jpg",
+        "release_date": "2009-08-31",
+        "genres": [
+            "Post-hardcore",
+            "Emo pop",
+            "Heavy metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "The Wonder Years",
+        "album_title": "The Upsides",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/84/Wonderyearsupsides.jpg",
+        "release_date": "2010-01-26",
+        "genres": [
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Wonder Years",
+        "album_title": "Suburbia I've Given You All and Now I'm Nothing",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/e1/Suburbia_I%27ve_Given_You_All_and_Now_I%27m_Nothing.jpg",
+        "release_date": "2011-06-14",
+        "genres": [
+            "Emo",
+            "Pop-punk",
+            "Melodic hardcore",
+            "Post-hardcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "The Wonder Years",
+        "album_title": "The Greatest Generation",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/ed/The_Greatest_Generation_The_Wonder_Years_Album_Cover.jpg",
+        "release_date": "2013-05-14",
+        "genres": [
+            "Pop-punk",
+            "Emo",
+            "Melodic hardcore"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "The Wonder Years",
+        "album_title": "No Closer to Heaven",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6d/No_Closer_to_Heaven.png",
+        "release_date": "2015-09-04",
+        "genres": [
+            "Alternative rock",
+            "Pop-punk",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Wonder Years",
+        "album_title": "Sister Cities",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b2/The_Wonder_Years_-_Sister_Cities_album_art.jpg",
+        "release_date": "2018-04-06",
+        "genres": [
+            "Alternative rock",
+            "Emo"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "The Wonder Years",
+        "album_title": "The Hum Goes on Forever",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f1/The_Hum_Goes_on_Forever.png",
+        "release_date": "2022-09-23",
+        "genres": [
+            "Alternative rock",
+            "Emo",
+            "Pop-punk"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Saosin",
+        "album_title": "Saosin",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f9/Saosincover.jpg",
+        "release_date": "2006-09-26",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Alternative rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Say Anything",
+        "album_title": "...Is a Real Boy",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b2/Say_Anything_Is_a_Real_Boy.png",
+        "release_date": "2004-08-03",
+        "genres": [
+            "Emo",
+            "Indie rock",
+            "Pop-punk",
+            "Punk rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Say Anything",
+        "album_title": "In Defense of the Genre",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f2/In_Defense_of_the_Genre.jpg",
+        "release_date": "2007-10-23",
+        "genres": [
+            "Pop-punk",
+            "Emo",
+            "Alternative rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Say Anything",
+        "album_title": "Anarchy, My Dear",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f6/SayAnything-AnarchyMyDear.jpeg",
+        "release_date": "2012-03-13",
+        "genres": [
+            "Emo",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Basement",
+        "album_title": "I Wish I Could Stay Here",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6f/Basement_I_Wish_I_Could_Stay_Here.png",
+        "release_date": "2011-07-05",
+        "genres": [
+            "Emo",
+            "Post-hardcore",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Basement",
+        "album_title": "Colourmeinkindness",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f7/Colourmeinkindness.jpg",
+        "release_date": "2012-10-23",
+        "genres": [
+            "Alternative rock",
+            "Soft grunge",
+            "Emo",
+            "Indie rock",
+            "Post-hardcore",
+            "Punk rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Suicide Silence",
+        "album_title": "The Cleansing",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/01/Suicide_Silence_-_The_Cleansing.jpg",
+        "release_date": "2007-09-18",
+        "genres": [
+            "Deathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Suicide Silence",
+        "album_title": "No Time to Bleed",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/52/No_Time_to_Bleed_high-res.jpg",
+        "release_date": "2009-06-30",
+        "genres": [
+            "Deathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Suicide Silence",
+        "album_title": "The Black Crown",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/64/SS_The_Black_Crown.jpg",
+        "release_date": "2011-07-12",
+        "genres": [
+            "Deathcore",
+            "Nu metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "As I Lay Dying",
+        "album_title": "Shadows Are Security",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/d8/Shadows_are_security.jpg",
+        "release_date": "2005-06-14",
+        "genres": [
+            "Melodic metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "As I Lay Dying",
+        "album_title": "Shaped by Fire",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/cb/AILDShapedByFirecover.jpg",
+        "release_date": "2019-09-20",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Devil Wears Prada",
+        "album_title": "Plagues",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/5a/The_Devil_Wears_Prada_Plagues_2007.png",
+        "release_date": "2007-08-21",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Devil Wears Prada",
+        "album_title": "With Roots Above and Branches Below",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f4/With_Roots_Above_and_Branches_Below_2009.png",
+        "release_date": "2009-05-05",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
     }
 ]
