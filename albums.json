@@ -2145,5 +2145,125 @@
             "Hardcore punk"
         ],
         "owned": true
+    },
+    {
+        "album_artist": "La Dispute",
+        "album_title": "Somewhere at the Bottom of the River Between Vega and Altair",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/29/Somewhereatthebottom.jpg",
+        "release_date": "2008-11-11",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Spoken word"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "La Dispute",
+        "album_title": "Wildlife",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/36/La_Dispute-Wildlife%28with_text%29.jpg",
+        "release_date": "2011-10-04",
+        "genres": [
+            "Post-hardcore",
+            "Progressive rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Lamb of God",
+        "album_title": "Ashes of the Wake",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/2e/Lamb_of_God_-_Ashes_of_the_Wake.jpg",
+        "release_date": "2004-08-31",
+        "genres": [
+            "Thrash metal",
+            "Metalcore",
+            "Groove metal",
+            "Death metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Lamb of God",
+        "album_title": "Sacrament",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/e3/Lamb_of_god_sacrament.jpg",
+        "release_date": "2006-08-22",
+        "genres": [
+            "Groove metal",
+            "Metalcore",
+            "Thrash metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Like Moths to Flames",
+        "album_title": "When We Don't Exist",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/fc/Like_Moths_to_Flames_When_We_Don%27t_Exist.jpg",
+        "release_date": "2011-11-08",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Like Moths to Flames",
+        "album_title": "An Eye for an Eye",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1c/Like_Moths_to_Flames_-_An_Eye_For_an_Eye.jpg",
+        "release_date": "2013-07-09",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Like Moths to Flames",
+        "album_title": "The Dying Things We Live For",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/ab/Like_Moths_to_Flames_-_The_Dying_Things_We_Live_For.jpg",
+        "release_date": "2015-10-23",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Like Moths to Flames",
+        "album_title": "Dark Divine",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/81/Dark_Divine_cover.jpg",
+        "release_date": "2017-11-03",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Local Natives",
+        "album_title": "Hummingbird",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b1/Hummingbird_%28local_natives_album%29.jpg",
+        "release_date": "2013-01-29",
+        "genres": [
+            "Indie rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "LoveHateHero",
+        "album_title": "White Lies",
+        "album_art": "https://dn710201.ca.archive.org/0/items/mbid-eb4a6b61-d81b-4e3c-9afa-7ce014d51304/mbid-eb4a6b61-d81b-4e3c-9afa-7ce014d51304-35816486123_thumb250.jpg",
+        "release_date": "2007",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Lydia",
+        "album_title": "Illuminate",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7b/Illunnm.jpg",
+        "release_date": "2008-03-18",
+        "genres": [
+            "Indie rock"
+        ],
+        "owned": false
     }
 ]
