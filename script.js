@@ -80,7 +80,22 @@ function render() {
     const right = text(b[sortKey]);
     if (!left) return 1;
     if (!right) return -1;
-    return left.localeCompare(right, undefined, { numeric: true, sensitivity: "base" }) * direction;
+    const primary = left.localeCompare(right, undefined, { numeric: true, sensitivity: "base" }) * direction;
+    if (primary || sort.startsWith("date")) return primary;
+
+    if (sort === "artist") {
+      const leftDate = text(a.release_date);
+      const rightDate = text(b.release_date);
+      if (!leftDate) return rightDate ? 1 : 0;
+      if (!rightDate) return -1;
+      return leftDate.localeCompare(rightDate, undefined, { numeric: true, sensitivity: "base" });
+    }
+
+    const leftYear = Number(text(a.release_date).match(/\b\d{4}\b/)?.[0]);
+    const rightYear = Number(text(b.release_date).match(/\b\d{4}\b/)?.[0]);
+    if (Number.isNaN(leftYear)) return Number.isNaN(rightYear) ? 0 : 1;
+    if (Number.isNaN(rightYear)) return -1;
+    return leftYear - rightYear;
   });
 
   grid.replaceChildren(...filtered.map(createCard));
