@@ -1349,6 +1349,380 @@
         "album_art": "https://dn710109.ca.archive.org/0/items/mbid-6deb7aa0-2606-4321-8e85-ef793f15c41e/mbid-6deb7aa0-2606-4321-8e85-ef793f15c41e-34381289102_thumb250.jpg",
         "release_date": "2008",
         "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Evanescence",
+        "album_title": "Fallen",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/25/Evanescence_-_Fallen.png",
+        "release_date": "2003-03-04",
+        "genres": [
+            "Nu metal",
+            "Alternative metal",
+            "Gothic metal"
+        ],
         "owned": true
+    },
+    {
+        "album_artist": "Escape the Fate",
+        "album_title": "Dying Is Your Latest Fashion",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/fd/Dyingisyourlatestfashionescapethefate.jpg",
+        "release_date": "2006-09-26",
+        "genres": [
+            "Post-hardcore",
+            "Emo"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Escape the Fate",
+        "album_title": "This War Is Ours",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a6/Escapethefate-thiswarisours.jpg",
+        "release_date": "2008-10-21",
+        "genres": [
+            "Post-hardcore",
+            "Hard rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Escape the Fate",
+        "album_title": "Escape the Fate",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/47/Escape_The_Fate_Cover.jpg",
+        "release_date": "2010-11-02",
+        "genres": [
+            "Alternative metal",
+            "Post-hardcore",
+            "Hard rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fact",
+        "album_title": "Fact",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1a/Fact_%28album%29.jpg",
+        "release_date": "2009-04-14",
+        "genres": [
+            "Post-hardcore",
+            "Easycore",
+            "Alternative metal",
+            "Electronicore",
+            "Metalcore",
+            "Progressive rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fact",
+        "album_title": "burundanga",
+        "album_art": "https://ia801007.us.archive.org/34/items/mbid-3c7de985-5ab0-445f-9d34-0c9021cd3183/mbid-3c7de985-5ab0-445f-9d34-0c9021cd3183-1377454017_thumb250.jpg",
+        "release_date": "2012",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Fall Out Boy",
+        "album_title": "Take This to Your Grave",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/01/Take_This_To_Your_Grave.jpg",
+        "release_date": "2003-05-06",
+        "genres": [
+            "Pop-punk",
+            "Emo",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fall Out Boy",
+        "album_title": "From Under the Cork Tree",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/00/Fall_Out_Boy_-_From_Under_the_Cork_Tree_-_CD_album_cover.jpg",
+        "release_date": "2005-05-03",
+        "genres": [
+            "Pop-punk",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fall Out Boy",
+        "album_title": "Infinity on High",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/69/Infinityonhigh.jpg",
+        "release_date": "2007-02-06",
+        "genres": [
+            "Pop-punk",
+            "Pop-rock",
+            "Emo",
+            "Alternative rock"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Fall Out Boy",
+        "album_title": "Folie à Deux",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/47/Fobfolie.jpg",
+        "release_date": "2008-12-10",
+        "genres": [
+            "Pop",
+            "Power-pop",
+            "Pop rock",
+            "Pop-punk",
+            "Alternative rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fear, and Loathing in Las Vegas",
+        "album_title": "Dance & Scream",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/8d/Dance_%26_Scream.jpg",
+        "release_date": "2010-11-24",
+        "genres": [
+            "Electronicore",
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fear, and Loathing in Las Vegas",
+        "album_title": "All That We Have Now",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/98/FALIV_All_That_We_Have_Now_cover.png",
+        "release_date": "2012-08-08",
+        "genres": [
+            "Post-hardcore",
+            "Electronicore",
+            "Metalcore",
+            "Easycore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fear, and Loathing in Las Vegas",
+        "album_title": "Phase 2",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/80/FALILV_Phase_2_cover.jpg",
+        "release_date": "2014-08-06",
+        "genres": [
+            "Post-hardcore",
+            "Electronicore",
+            "Metalcore",
+            "Easycore",
+            "Electropop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fear, and Loathing in Las Vegas",
+        "album_title": "Feeling of Unity",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/64/FALILVFeelingOfUnity.jpg",
+        "release_date": "2015-09-30",
+        "genres": [
+            "Electronicore",
+            "Post-hardcore",
+            "Easycore",
+            "Electropop",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fear, and Loathing in Las Vegas",
+        "album_title": "New Sunrise",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/54/FALILVNewSunrise.jpg",
+        "release_date": "2017-10-25",
+        "genres": [
+            "Electronicore",
+            "Easycore",
+            "Post-hardcore",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fear, and Loathing in Las Vegas",
+        "album_title": "Hypertoughness",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/0e/FALILVHypertoughness.jpg",
+        "release_date": "2019-12-04",
+        "genres": [
+            "Electronicore",
+            "Post-hardcore",
+            "Metalcore",
+            "Electropop",
+            "Easycore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fear, and Loathing in Las Vegas",
+        "album_title": "Cocoon for the Golden Future",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/81/Cocoon_for_the_Golden_Future.jpg",
+        "release_date": "2022-10-26",
+        "genres": [
+            "Electronicore",
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Finch",
+        "album_title": "What It Is to Burn",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/4f/WhatItIsToBurn.jpg",
+        "release_date": "2002-03-12",
+        "genres": [
+            "Emo",
+            "Pop-punk",
+            "Post-hardcore",
+            "Nu metal",
+            "Hardcore punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fit for a King",
+        "album_title": "Slave to Nothing",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b3/Slave_to_Nothing_by_Fit_for_a_King.jpg",
+        "release_date": "2014-10-14",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fit for an Autopsy",
+        "album_title": "The Great Collapse",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7a/FitforanAutopsyTGC.jpg",
+        "release_date": "2017-03-17",
+        "genres": [
+            "Deathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Fit for an Autopsy",
+        "album_title": "The Sea of Tragic Beasts",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/30/FitforanAutopsyTSOTB.jpg",
+        "release_date": "2019-10-25",
+        "genres": [
+            "Deathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Foals",
+        "album_title": "Antidotes",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/4c/Foalsantidotescover.jpg",
+        "release_date": "2008-03-24",
+        "genres": [
+            "Indie rock",
+            "Dance punk",
+            "Post-punk revival",
+            "Math rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Foals",
+        "album_title": "Total Life Forever",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/ea/Totallifeforever.jpg",
+        "release_date": "2010-05-10",
+        "genres": [
+            "Indie rock",
+            "Post-rock",
+            "Math rock",
+            "Post-punk revival"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Foxing",
+        "album_title": "The Albatross",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/2f/The_Albatross_Foxing.jpg",
+        "release_date": "2013-11-12",
+        "genres": [
+            "Emo",
+            "Chamber rock",
+            "Indie rock",
+            "Math rock",
+            "Post-rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Foxing",
+        "album_title": "Dealer",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a5/Dealer_Foxing.jpg",
+        "release_date": "2015-10-30",
+        "genres": [
+            "Emo",
+            "Indie rock",
+            "Post-rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "From Autumn to Ashes",
+        "album_title": "Holding a Wolf by the Ears",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/3f/Holding_a_Wolf_by_the_Ears.jpg",
+        "release_date": "2007-04-10",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "From First to Last",
+        "album_title": "Dear Diary, My Teen Angst Has a Bodycount",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/45/FFTL123.jpg",
+        "release_date": "2004-06-28",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Punk rock",
+            "Heavy metal",
+            "Hardcore punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "From First to Last",
+        "album_title": "Dead Trees",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/14/From_First_To_Last_-_Dead_Trees.jpg",
+        "release_date": "2015-04-23",
+        "genres": [
+            "Post-hardcore",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Front Porch Step",
+        "album_title": "Aware",
+        "album_art": "https://dn711001.ca.archive.org/0/items/mbid-6d0e355e-f26d-486a-a537-3e56458425ab/mbid-6d0e355e-f26d-486a-a537-3e56458425ab-9138693493_thumb250.jpg",
+        "release_date": "2013-11-12",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Funeral for a Friend",
+        "album_title": "Casually Dressed & Deep in Conversation",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a3/Casually_dressed.jpg",
+        "release_date": "2003-10-13",
+        "genres": [
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Funeral for a Friend",
+        "album_title": "Hours",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/d3/Hours_-_Funeral_for_a_Friend.jpg",
+        "release_date": "2005-06-13",
+        "genres": [
+            "Post-hardcore",
+            "Emo"
+        ],
+        "owned": false
     }
 ]
