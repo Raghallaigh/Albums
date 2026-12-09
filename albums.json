@@ -3763,7 +3763,7 @@
     },
     {
         "album_artist": "Sworn In",
-        "album_title": "All Smiles ",
+        "album_title": "All Smiles",
         "album_art": "https://upload.wikimedia.org/wikipedia/en/5/56/Sworn_In_AllSmiles.jpg",
         "release_date": "2017-06-30",
         "genres": [
@@ -3772,6 +3772,544 @@
             "Emo",
             "Noisecore",
             "Dark ambient"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Taking Back Sunday",
+        "album_title": "Tell All Your Friends",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/ef/Tellallyourfriends.jpg",
+        "release_date": "2002-03-26",
+        "genres": [
+            "Emo",
+            "Post-hardcore",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Taking Back Sunday",
+        "album_title": "Where You Want to Be",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/07/Taking_back_sunday_where_you_want_to_be.jpg",
+        "release_date": "2004-07-27",
+        "genres": [
+            "Pop-punk",
+            "Emo",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Taking Back Sunday",
+        "album_title": "Louder Now",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/9e/Taking_back_sunday_louder_now.jpg",
+        "release_date": "2006-04-25",
+        "genres": [
+            "Alternative rock",
+            "Pop-punk",
+            "Emo",
+            "Emo pop"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Taking Back Sunday",
+        "album_title": "New Again",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/cf/TakingbacksundayNEWAGAIN.jpg",
+        "release_date": "2009-06-02",
+        "genres": [
+            "Alternative rock",
+            "Pop rock",
+            "Pop-punk",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Taking Back Sunday",
+        "album_title": "Taking Back Sunday",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/cc/Taking_Back_Sunday_Self-Titled.jpg",
+        "release_date": "2011-06-28",
+        "genres": [
+            "Pop-punk",
+            "Alternative rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Texas in July",
+        "album_title": "I Am",
+        "album_art": "https://dn721207.ca.archive.org/0/items/mbid-d17ff613-7da3-4ecf-83f8-0683785bb55c/mbid-d17ff613-7da3-4ecf-83f8-0683785bb55c-41856753968_thumb250.jpg",
+        "release_date": "2009",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Texas in July",
+        "album_title": "Bloodwork",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/32/Bloodwork_cover.jpg",
+        "release_date": "2014-09-16",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Chariot",
+        "album_title": "Long Live",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/87/ChariotLongLive.jpg",
+        "release_date": "2010-11-23",
+        "genres": [
+            "Metalcore",
+            "Mathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Chariot",
+        "album_title": "One Wing",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f1/The_Chariot_-_One_Wing.jpg",
+        "release_date": "2012-08-28",
+        "genres": [
+            "Metalcore",
+            "Mathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Cinematic Orchestra",
+        "album_title": "Ma Fleur",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/05/Album_ma_fleur_cover.jpg",
+        "release_date": "2007-05-07",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "The Correspondents",
+        "album_title": "Puppet Loosely Strung",
+        "album_art": "https://dn710106.ca.archive.org/0/items/mbid-4246548a-16d5-4351-a4dd-5f6e7a198c64/mbid-4246548a-16d5-4351-a4dd-5f6e7a198c64-40632559147_thumb250.jpg",
+        "release_date": "2014-03-10",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "The Dead South",
+        "album_title": "Good Company",
+        "album_art": "https://dn710402.ca.archive.org/0/items/mbid-14ac8679-e580-4c19-be34-c020a2cadd8a/mbid-14ac8679-e580-4c19-be34-c020a2cadd8a-46729364067_thumb250.jpg",
+        "release_date": "2014",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "The Front Bottoms",
+        "album_title": "The Front Bottoms",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/0b/Thefrontbottomsselftitled.jpg",
+        "release_date": "2011-09-06",
+        "genres": [
+            "Indie rock",
+            "Folk punk",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Front Bottoms",
+        "album_title": "Talon of the Hawk",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/06/Talon_of_the_Hawk.jpg",
+        "release_date": "2013-05-21",
+        "genres": [
+            "Indie rock",
+            "Folk punk",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Ghost Inside",
+        "album_title": "Fury and the Fallen Ones",
+        "album_art": "https://dn721502.ca.archive.org/0/items/mbid-4104fe77-aff3-4536-9359-e6df40e44898/mbid-4104fe77-aff3-4536-9359-e6df40e44898-45056043513_thumb250.jpg",
+        "release_date": "2008-04-15",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "The Ghost Inside",
+        "album_title": "Get What You Give",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/c8/Get_What_You_Give.jpg",
+        "release_date": "2012-06-19",
+        "genres": [
+            "Metalcore",
+            "Melodic hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Haunted",
+        "album_title": "The Dead Eye",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Haunted_-_The_Dead_Eye.jpg",
+        "release_date": "2006-10-30",
+        "genres": [
+            "Thrash metal",
+            "Melodic death metal",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Hotelier",
+        "album_title": "Home, Like Noplace Is There",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a6/The_hotelier_home.jpg",
+        "release_date": "2014-02-25",
+        "genres": [
+            "Indie rock",
+            "Punk rock",
+            "Emo",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Number Twelve Looks Like You",
+        "album_title": "Mongrel",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/42/Mongrel_2007.jpg",
+        "release_date": "2007-06-19",
+        "genres": [
+            "Mathcore",
+            "Post-hardcore",
+            "Jazzcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Offspring",
+        "album_title": "Ignition",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7c/The_Offspring-Ignition.jpg",
+        "release_date": "1992-09-25",
+        "genres": [
+            "Punk rock",
+            "Skate punk",
+            "Hardcore punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Offspring",
+        "album_title": "Smash",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/80/TheOffspringSmashalbumcover.jpg",
+        "release_date": "1994-04-08",
+        "genres": [
+            "Punk rock",
+            "Skate punk",
+            "Pop-punk",
+            "Melodic hardcore",
+            "Grunge"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Offspring",
+        "album_title": "Americana",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f5/TheOffspringAmericanaalbumcover.jpg",
+        "release_date": "1998-11-17",
+        "genres": [
+            "Punk rock",
+            "Skate punk",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Offspring",
+        "album_title": "Conspiracy of One",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/27/The_Offspring-Conspiracy_of_One.jpg",
+        "release_date": "2000-11-14",
+        "genres": [
+            "Punk rock",
+            "Skate punk",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Offspring",
+        "album_title": "Rise and Fall, Rage and Grace",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Offspring_-_Rise_and_Fall%2C_Rage_and_Grace.jpg",
+        "release_date": "2008-06-11",
+        "genres": [
+            "Punk rock",
+            "Pop-punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Plot in You",
+        "album_title": "Dispose",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/2f/Dispose_plot_in_you.jpg",
+        "release_date": "2018-02-16",
+        "genres": [
+            "Alternative rock",
+            "Post-hardcore",
+            "Pop rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Saddest Landscape",
+        "album_title": "After the Lights",
+        "album_art": "https://dn721708.ca.archive.org/0/items/mbid-36f9f405-10a2-4af8-9dad-392a62ddbd29/mbid-36f9f405-10a2-4af8-9dad-392a62ddbd29-7325743369_thumb250.jpg",
+        "release_date": "2012",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "The Saddest Landscape",
+        "album_title": "Lift Your Burdens High for This Is Where We Cross",
+        "album_art": "https://dn710601.ca.archive.org/0/items/mbid-66cf898d-0c0e-491f-b67e-41aef82d87af/mbid-66cf898d-0c0e-491f-b67e-41aef82d87af-25779051299_thumb250.jpg",
+        "release_date": "2004",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "The Saddest Landscape",
+        "album_title": "The Sound of the Spectacle",
+        "album_art": "https://dn710705.ca.archive.org/0/items/mbid-46ea2ad5-d119-4999-8889-e65a07b02d3b/mbid-46ea2ad5-d119-4999-8889-e65a07b02d3b-45483824574_thumb250.jpg",
+        "release_date": "2003",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "The Tony Danza Tapdance Extravaganza",
+        "album_title": "Danza III: The Series of Unfortunate Events",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/5d/Danza3.jpg",
+        "release_date": "2010-07-06",
+        "genres": [
+            "Mathcore",
+            "Djent"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The Tony Danza Tapdance Extravaganza",
+        "album_title": "Danza IIII: The Alpha – The Omega",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/4c/Danza_IIII.jpg",
+        "release_date": "2012-10-16",
+        "genres": [
+            "Mathcore",
+            "Djent",
+            "Deathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "The White Noise",
+        "album_title": "AM/PM",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/8a/The_White_Noise_-_AMPM.jpg",
+        "release_date": "2017-06-23",
+        "genres": [
+            "Post-hardcore",
+            "Punk rock",
+            "Hardcore punk",
+            "Melodic hardcore",
+            "Industrial punk"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Thrice",
+        "album_title": "The Illusion of Safety",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/05/Thrice_-_The_Illusion_of_Safety_cover.jpg",
+        "release_date": "2002-02-05",
+        "genres": [
+            "Post-hardcore",
+            "Melodic hardcore",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Thrice",
+        "album_title": "The Artist in the Ambulance",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/d7/Thrice_-_The_Artist_in_the_Ambulance_cover.jpg",
+        "release_date": "2003-07-22",
+        "genres": [
+            "Post-hardcore",
+            "Melodic hardcore",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Throw the Fight",
+        "album_title": "Transmissions",
+        "album_art": "https://dn710608.ca.archive.org/0/items/mbid-e0cee86d-0926-4465-b879-f59332065426/mbid-e0cee86d-0926-4465-b879-f59332065426-13501717326_thumb250.jpg",
+        "release_date": "2016",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Thursday",
+        "album_title": "Full Collapse",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/23/Thursday%2BFull%2BCollapse.jpg",
+        "release_date": "2001-04-10",
+        "genres": [
+            "Post-hardcore",
+            "Emo"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Thursday",
+        "album_title": "War All the Time",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/84/WarAllTheTime.jpeg",
+        "release_date": "2003-09-16",
+        "genres": [
+            "Post-hardcore",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Thy Art Is Murder",
+        "album_title": "Hate",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/7a/Thy_Art_Is_Murder_Hate.jpg",
+        "release_date": "2012-10-19",
+        "genres": [
+            "Deathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Thy Art Is Murder",
+        "album_title": "Holy War",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/3/39/Thy_Art_Is_Murder_-_Holy_War.jpg",
+        "release_date": "2015-06-26",
+        "genres": [
+            "Deathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Tiny Moving Parts",
+        "album_title": "Celebrate",
+        "album_art": "https://dn710608.ca.archive.org/0/items/mbid-b8cfa110-7cd7-48bd-b0a8-cbf3ded7c315/mbid-b8cfa110-7cd7-48bd-b0a8-cbf3ded7c315-14363220600_thumb250.jpg",
+        "release_date": "2016",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Touché Amoré",
+        "album_title": "...To the Beat of a Dead Horse",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a9/To_the_Beat_of_a_Dead_Horse_-_Touche_Amore.jpg",
+        "release_date": "2009-08-04",
+        "genres": [
+            "Post-hardcore",
+            "Melodic hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Trivium",
+        "album_title": "Ascendancy",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a6/Ascendancy_album_cover.jpg",
+        "release_date": "2005-03-15",
+        "genres": [
+            "Melodic metalcore",
+            "Thrash metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Trivium",
+        "album_title": "The Crusade",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/03/Trivium_-_The_Crusade.jpg",
+        "release_date": "2006-10-10",
+        "genres": [
+            "Thrash metal",
+            "Progressive metal",
+            "Speed metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Trivium",
+        "album_title": "Shogun",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/e6/Trivium_-_Shogun.jpg",
+        "release_date": "2008-09-23",
+        "genres": [
+            "Thrash metal",
+            "Progressive metal",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Trivium",
+        "album_title": "In Waves",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/62/Triviuminwavescover.jpg",
+        "release_date": "2011-08-02",
+        "genres": [
+            "Metalcore",
+            "Heavy metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Trivium",
+        "album_title": "Vengeance Falls",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a5/Vengeance_Falls_Artwork.jpg",
+        "release_date": "2013-10-10",
+        "genres": [
+            "Thrash metal",
+            "Heavy metal",
+            "Melodic metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Trivium",
+        "album_title": "The Sin and the Sentence",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/71/The_Sin_and_the_Sentence_album_cover.jpg",
+        "release_date": "2017-10-20",
+        "genres": [
+            "Thrash metal",
+            "Heavy metal",
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Trophy Eyes",
+        "album_title": "Chemical Miracle",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6c/Trophy_Eyes_-_Chemical_Miracle.jpg",
+        "release_date": "2016-10-14",
+        "genres": [
+            "Melodic hardcore",
+            "Emo",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Underoath",
+        "album_title": "The Changing of Times",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/25/Underoath-The_Changing_of_Times.jpg",
+        "release_date": "2002-02-26",
+        "genres": [
+            "Metalcore",
+            "Indie rock",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Underoath",
+        "album_title": "They're Only Chasing Safety",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/5e/Underoath-Theyre_Only_Chasing_Safety.jpg",
+        "release_date": "2004-06-15",
+        "genres": [
+            "Metalcore",
+            "Indie rock",
+            "Emo"
         ],
         "owned": false
     }
