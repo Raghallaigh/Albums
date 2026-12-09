@@ -1724,5 +1724,69 @@
             "Emo"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Get Scared",
+        "album_title": "Best Kind of Mess",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/a0/Bestkindamess.jpg",
+        "release_date": "2011-07-12",
+        "genres": [
+            "Post-hardcore",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Get Scared",
+        "album_title": "Built for Blame, Laced with Shame",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/03/Builtforblamelacedwithshame.png",
+        "release_date": "2012-08-28",
+        "genres": [
+            "Post-hardcore",
+            "Emo",
+            "Alternative rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Get Scared",
+        "album_title": "Everyone's Out to Get Me",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/77/EOTGMcover.jpg",
+        "release_date": "2013-11-11",
+        "genres": [
+            "Post-hardcore",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Get Scared",
+        "album_title": "Demons",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/1d/Get_Scared_Demons_album_cover.jpg",
+        "release_date": "2015-10-30",
+        "genres": [
+            "Post-hardcore",
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Good Tiger",
+        "album_title": "A Head Full of Moonlight",
+        "album_art": "https://dn711109.ca.archive.org/0/items/mbid-769853a6-8695-4ec2-9488-455503308472/mbid-769853a6-8695-4ec2-9488-455503308472-11893302369_thumb250.jpg",
+        "release_date": "2015",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Greeley Estates",
+        "album_title": "Go West Young Man, Let the Evil Go East",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b2/Go-west-young-man-let-the-evil-go-east-greeley-estates.jpg",
+        "release_date": "2008-05-06",
+        "genres": [
+            "Metalcore",
+            "Post-hardcore"
+        ],
+        "owned": false
     }
 ]
