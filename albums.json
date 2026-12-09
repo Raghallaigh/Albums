@@ -1788,5 +1788,162 @@
             "Post-hardcore"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Hanabie.",
+        "album_title": "Girl's Reform Manifest",
+        "album_art": "https://ia801402.us.archive.org/9/items/mbid-a098c05a-bc93-4c0d-b01e-70015b0727ea/mbid-a098c05a-bc93-4c0d-b01e-70015b0727ea-34632313545_thumb250.jpg",
+        "release_date": "2021",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Have Heart",
+        "album_title": "Songs to Scream at the Sun",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/72/STSATS.jpg",
+        "release_date": "2008-07-08",
+        "genres": [
+            "Hardcore punk",
+            "Melodic hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Have Mercy",
+        "album_title": "The Earth Pushed Back",
+        "album_art": "https://ia903107.us.archive.org/0/items/mbid-2a7f9ea8-3f3c-417b-9207-1220e4640ec9/mbid-2a7f9ea8-3f3c-417b-9207-1220e4640ec9-10908043859_thumb250.jpg",
+        "release_date": "2013",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Hawthorne Heights",
+        "album_title": "The Silence in Black and White",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/ba/Hawthorne_Heights%27_debut_-_TSIB%26W.jpg",
+        "release_date": "2004-07-08",
+        "genres": [
+            "Emo",
+            "Post-hardcore",
+            "Emo pop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Hawthorne Heights",
+        "album_title": "If Only You Were Lonely",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/d6/If_Only_You_Were_Lonely_.jpg",
+        "release_date": "2006-02-28",
+        "genres": [
+            "Emo",
+            "Pop-punk",
+            "Post-hardcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Hello Sleepwalkers",
+        "album_title": "Masked Monkey Awakening",
+        "album_art": "https://dn710709.ca.archive.org/0/items/mbid-9a5596b9-b501-4708-8455-b6e38fad0e44/mbid-9a5596b9-b501-4708-8455-b6e38fad0e44-41394215504_thumb250.jpg",
+        "release_date": "2014-02-19",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Hello Sleepwalkers",
+        "album_title": "Planless Perfection",
+        "album_art": "https://ia801406.us.archive.org/33/items/mbid-2d5a48ea-5478-4696-88c4-dddb6fb47f5f/mbid-2d5a48ea-5478-4696-88c4-dddb6fb47f5f-13763355491_thumb250.jpg",
+        "release_date": "2016-03-23",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Hollywood Undead",
+        "album_title": "Swan Songs",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6a/Hollywoodundeadswansongs.jpg",
+        "release_date": "2008-09-02",
+        "genres": [
+            "Rap rock",
+            "Nu metal"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Hollywood Undead",
+        "album_title": "American Tragedy",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/c/cb/Hollywood_Undead_-_American_Tragedy.jpg",
+        "release_date": "2011-04-04",
+        "genres": [
+            "Rap rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Hollywood Undead",
+        "album_title": "Notes from the Underground",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/4/44/Nftu_artwork.jpg",
+        "release_date": "2013-01-08",
+        "genres": [
+            "Rap rock",
+            "Rap metal",
+            "Alternative hip hop",
+            "Alternative rock",
+            "Rapcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Hollywood Undead",
+        "album_title": "Day of the Dead",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/8/8e/HU_DOTDCover.jpg",
+        "release_date": "2015-03-31",
+        "genres": [
+            "Rap rock",
+            "Alternative rock",
+            "Electronic rock",
+            "Hip hop",
+            "Nu metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Hot Mulligan",
+        "album_title": "Pilot",
+        "album_art": "https://dn710201.ca.archive.org/0/items/mbid-76f3581b-9ddc-4648-beac-6bddf771e6cc/mbid-76f3581b-9ddc-4648-beac-6bddf771e6cc-35599203716_thumb250.jpg",
+        "release_date": "2018",
+        "genres": [],
+        "owned": false
+    },
+    {
+        "album_artist": "Hot Mulligan",
+        "album_title": "You'll Be Fine",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/72/You%E2%80%99ll_Be_Fine_Hot_Mulligan.jpg",
+        "release_date": "2020-03-06",
+        "genres": [
+            "Emo"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Hot Mulligan",
+        "album_title": "Why Would I Watch",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b7/Why_Would_I_Watch_Hot_Mulligan.jpg",
+        "release_date": "2023-05-12",
+        "genres": [
+            "Emo",
+            "Pop-punk",
+            "Alternative rock",
+            "Post-emo"
+        ],
+        "owned": true
+    },
+    {
+        "album_artist": "Hot Mulligan",
+        "album_title": "The Sound a Body Makes When It's Still",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/d1/Hot_Mulligan_%E2%80%93_The_Sound_a_Body_Makes_When_It%27s_Still.jpg",
+        "release_date": "2025-08-22",
+        "genres": [
+            "Emo"
+        ],
+        "owned": true
     }
 ]
