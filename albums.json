@@ -4374,5 +4374,127 @@
         "release_date": "2008",
         "genres": [],
         "owned": false
+    },
+    {
+        "album_artist": "Wage War",
+        "album_title": "Blueprints",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/2/22/WageWar_Blueprints.jpg",
+        "release_date": "2015-11-27",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Wage War",
+        "album_title": "Deadweight",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/eb/WageWar_Deadweight.jpg",
+        "release_date": "2017-08-04",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Wage War",
+        "album_title": "Pressure",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/5b/WWPressure.jpg",
+        "release_date": "2019-08-30",
+        "genres": [
+            "Metalcore",
+            "Pop metal",
+            "Post-hardcore",
+            "Electropop"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "We Butter the Bread with Butter",
+        "album_title": "Der Tag an dem die Welt unterging",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/58/WBTBWB%27s_2nd_LP_-_DTADDWU.jpg",
+        "release_date": "2010-05-14",
+        "genres": [
+            "Deathcore",
+            "Metalcore",
+            "Electronicore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "We Butter the Bread with Butter",
+        "album_title": "Das Monster aus dem Schrank",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/93/WBTBWB_debut.jpg",
+        "release_date": "2008-11-21",
+        "genres": [
+            "Deathcore",
+            "Electronicore",
+            "Melodic death metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "We Butter the Bread with Butter",
+        "album_title": "Goldkinder",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/e2/WBTBWB_Goldkinder.jpg",
+        "release_date": "2013-08-19",
+        "genres": [
+            "Metalcore",
+            "Electronicore",
+            "Industrial metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "We Butter the Bread with Butter",
+        "album_title": "Das Album",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/f/f2/Das_Album_%28We_Butter_the_Bread_with_Butter_album%29.jpg",
+        "release_date": "2021-09-24",
+        "genres": [
+            "Electronicore",
+            "Metalcore",
+            "Deathcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "While She Sleeps",
+        "album_title": "This Is the Six",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/a/ae/This_Is_The_Six_cover_art.jpg",
+        "release_date": "2012-08-13",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "While She Sleeps",
+        "album_title": "Brainwashed",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/00/Brainwashed_cover_art.jpg",
+        "release_date": "2015-03-23",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "While She Sleeps",
+        "album_title": "You Are We",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/d7/You_Are_We_cover_by_While_She_Sleeps.jpg",
+        "release_date": "2017-04-21",
+        "genres": [
+            "Metalcore"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "While She Sleeps",
+        "album_title": "So What?",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/9/96/So_What_cover_by_While_She_Sleeps.jpg",
+        "release_date": "2019-03-01",
+        "genres": [
+            "Metalcore",
+            "Alternative metal"
+        ],
+        "owned": false
     }
 ]
