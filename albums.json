@@ -4774,5 +4774,51 @@
             "Post-hardcore"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Mudvayne",
+        "album_title": "L.D. 50",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/6f/ElDeeFifty.jpeg",
+        "release_date": "2000-08-22",
+        "genres": [
+            "Nu metal",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Mudvayne",
+        "album_title": "Lost and Found",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/d/df/Mudvayne_lost_and_found.jpg",
+        "release_date": "2005-04-12",
+        "genres": [
+            "Alternative metal",
+            "Nu metal",
+            "Hard rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Mudvayne",
+        "album_title": "The New Game",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/6/68/Mudvayne_the_new_game.jpg",
+        "release_date": "2008-11-18",
+        "genres": [
+            "Alternative metal",
+            "Nu metal",
+            "Hard rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Mudvayne",
+        "album_title": "Mudvayne",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/72/MudvayneSELFTITLED.jpg",
+        "release_date": "2009-12-18",
+        "genres": [
+            "Nu metal",
+            "Alternative metal"
+        ],
+        "owned": false
     }
 ]
