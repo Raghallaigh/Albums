@@ -3176,17 +3176,6 @@
     },
     {
         "album_artist": "Radiohead",
-        "album_title": "Pablo Honey",
-        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/0f/Radiohead.pablohoney.albumart.jpg",
-        "release_date": "1993-02-22",
-        "genres": [
-            "Alternative rock",
-            "Grunge"
-        ],
-        "owned": false
-    },
-    {
-        "album_artist": "Radiohead",
         "album_title": "OK Computer",
         "album_art": "https://upload.wikimedia.org/wikipedia/en/b/ba/Radioheadokcomputer.png",
         "release_date": "1997-05-21",
