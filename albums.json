@@ -4820,5 +4820,97 @@
             "Alternative metal"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Skindred",
+        "album_title": "Babylon",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/7/73/Skindred_Babylon_%28Lava%29.jpg",
+        "release_date": "2002-07-03",
+        "genres": [
+            "Nu metal",
+            "Raggae metal",
+            "Rap metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Skindred",
+        "album_title": "Shark Bites and Dog Fights",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/05/Skindred_-_Shark_Bites_and_Dog_Fights.jpg",
+        "release_date": "2009-09-01",
+        "genres": [
+            "Alternative metal",
+            "Raggae",
+            "Nu metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Skindred",
+        "album_title": "Union Black",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/ea/Skindred_-_Union_Black.jpg",
+        "release_date": "2011-04-25",
+        "genres": [
+            "Nu metal",
+            "Raggae rock",
+            "Electronic rock"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Korn",
+        "album_title": "Korn",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/1/16/Korn-Korn.jpg",
+        "release_date": "1994-10-11",
+        "genres": [
+            "Nu metal",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Korn",
+        "album_title": "Life Is Peachy",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/0/03/Korn-LifeIsPeachy.jpg",
+        "release_date": "1996-10-15",
+        "genres": [
+            "Nu metal",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Korn",
+        "album_title": "Follow the Leader",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/52/Korn_follow_the_leader.jpg",
+        "release_date": "1998-08-18",
+        "genres": [
+            "Nu metal",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Korn",
+        "album_title": "Issues",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/b/b6/KoRnIssues.jpg",
+        "release_date": "1999-11-16",
+        "genres": [
+            "Nu metal",
+            "Alternative metal"
+        ],
+        "owned": false
+    },
+    {
+        "album_artist": "Korn",
+        "album_title": "See You on the Other Side",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/5/57/Korn_-_See_You_on_the_Other_Side.jpg",
+        "release_date": "2005-12-06",
+        "genres": [
+            "Nu metal",
+            "Alternative metal",
+            "Industrial"
+        ],
+        "owned": false
     }
 ]
