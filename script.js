@@ -80,7 +80,9 @@ function render() {
     const right = text(b[sortKey]);
     if (!left) return 1;
     if (!right) return -1;
-    const primary = left.localeCompare(right, undefined, { numeric: true, sensitivity: "base" }) * direction;
+    const leftSortValue = sort === "artist" ? left.replace(/^the /i, "") : left;
+    const rightSortValue = sort === "artist" ? right.replace(/^the /i, "") : right;
+    const primary = leftSortValue.localeCompare(rightSortValue, undefined, { numeric: true, sensitivity: "base" }) * direction;
     if (primary || sort.startsWith("date")) return primary;
 
     if (sort === "artist") {
