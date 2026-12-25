@@ -7,7 +7,7 @@
         "genres": [
             "Nu metal"
         ],
-        "owned": false
+        "owned": true
     },
     {
         "album_artist": "36 Crazyfists",
@@ -17,7 +17,7 @@
         "genres": [
             "Metalcore"
         ],
-        "owned": false
+        "owned": true
     },
     {
         "album_artist": "A Static Lullaby",
@@ -1162,7 +1162,7 @@
             "Nu metal",
             "Alternative metal"
         ],
-        "owned": false
+        "owned": true
     },
     {
         "album_artist": "Egypt Central",
@@ -4205,7 +4205,7 @@
             "Melodic metalcore",
             "Thrash metal"
         ],
-        "owned": false
+        "owned": true
     },
     {
         "album_artist": "Trivium",
@@ -4912,5 +4912,19 @@
             "Industrial"
         ],
         "owned": false
+    },
+    {
+        "album_artist": "Of Mice & Men",
+        "album_title": "Defy",
+        "album_art": "https://upload.wikimedia.org/wikipedia/en/e/e9/Defy_cover_by_Of_Mice_%26_Men.jpg",
+        "release_date": "",
+        "genres": [
+            "Nu metal",
+            "Alternative metal",
+            "Metalcore",
+            "Heavy metal",
+            "Hard rock"
+        ],
+        "owned": true
     }
 ]
